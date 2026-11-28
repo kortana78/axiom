@@ -335,6 +335,20 @@
       "seconds": 1007.1,
       "source": "llm:openai/gpt-oss-120b",
       "note": "focus on n3 and vv atoms which may capture structures for larger prime residues"
+    },
+    "order=zxy|atoms=n,n2v,nvv|mult=2|T=300|D=180": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1387.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use mult=2 to exploit scaling symmetry and target the remaining open residue classes"
+    },
+    "order=xzy|atoms=n,n2v,nvv|mult=1,3|T=120|D=80": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1315.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "Add nvv and a scaling factor 3 to explore deeper residue classes"
     }
   },
   "families": {
@@ -564,6 +578,16 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n3,nv,vv|mult=1|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n,n2v,nvv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n,n2v,nvv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
