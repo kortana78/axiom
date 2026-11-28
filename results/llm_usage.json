@@ -2,11 +2,11 @@
   "date": "2026-11-28",
   "providers": {
     "default": {
-      "completion_tokens": 2296,
+      "completion_tokens": 3637,
       "failures": 4,
       "last_error": "LLM request failed after retries: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k2jaj0tkffyv99vdq2rk4m48` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 7365, Requested 1873. Please try again in 9.285s. Need more tokens? Upgrade to Dev Tier today at https://cons",
-      "prompt_tokens": 8045,
-      "requests": 18
+      "prompt_tokens": 12835,
+      "requests": 20
     }
   },
   "runs": [
@@ -288,6 +288,24 @@
       "provider": "default",
       "requests": 3,
       "utc": "2026-11-28T08:07:09Z"
+    },
+    {
+      "completion_tokens": 683,
+      "ok": true,
+      "problem": "erdos_straus",
+      "prompt_tokens": 2395,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-11-28T20:21:47Z"
+    },
+    {
+      "completion_tokens": 658,
+      "ok": true,
+      "problem": "erdos_straus",
+      "prompt_tokens": 2395,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-11-28T20:21:49Z"
     }
   ]
 }

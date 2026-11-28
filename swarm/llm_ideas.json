@@ -507,8 +507,132 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 66,
+      "T": 110,
+      "atoms": [
+        "n3",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        2,
+        4
+      ],
+      "note": "mix cubic n and double\u2011v terms to reach new residue classes",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 78,
+      "T": 130,
+      "atoms": [
+        "n",
+        "n3",
+        "n2v"
+      ],
+      "mult": [
+        1,
+        2
+      ],
+      "note": "use linear and cubic components with a double\u2011v factor",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n2v",
+        "nvv"
+      ],
+      "mult": [
+        3
+      ],
+      "note": "focus on pure n2v/nvv interactions to capture remaining primes",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 72,
+      "T": 120,
+      "atoms": [
+        "n",
+        "n2",
+        "v"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "adds a square term n2 to capture residues where n is a quadratic residue",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 90,
+      "T": 150,
+      "atoms": [
+        "n3",
+        "nv",
+        "vv"
+      ],
+      "mult": [
+        1,
+        4
+      ],
+      "note": "uses cubic n3 to target classes with n \u2261 1 mod 3 and combines with nv, vv",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 108,
+      "T": 180,
+      "atoms": [
+        "n",
+        "nv",
+        "nvv"
+      ],
+      "mult": [
+        2
+      ],
+      "note": "single multiplier focuses on nvv patterns to reduce search breadth",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-11-28T08:06:55Z"
+  "updated_utc": "2026-11-28T20:21:49Z"
 }
