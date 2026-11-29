@@ -159,8 +159,91 @@
       "q": null,
       "rationale": "Improving the global height bound reduces the search space for larger S, making subsequent lattice or p\u2011adic steps feasible.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "modulus": 2310,
+        "residue_classes": 12
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A congruence sieve modulo the product of small primes reduces the search space before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 0.15,
+        "height_limit": 600
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Banding narrows the region of possible solutions by using refined height bounds, improving efficiency of lattice enumeration.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 7,
+      "rationale": "Use p-adic logarithms at the new prime 7 to obtain sharper linear forms in logarithms, reducing the exponent search space.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 12
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Apply a banding technique to the existing lattice to prune vectors with large coefficients before LLL, improving runtime for the current S.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "max_exponent": 500,
+        "modulus": 13
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "Introduce a modular sieving step with a small auxiliary prime to discard impossible exponent combinations early when extending to S={2,3,5,11}.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-11-28T08:07:09Z"
+  "updated_utc": "2026-11-29T07:44:45Z"
 }
