@@ -405,6 +405,41 @@
       "seconds": 498.1,
       "source": "llm:openai/gpt-oss-120b",
       "note": "allow triple multiplier to capture larger denominators"
+    },
+    "order=xzy|atoms=n2,n2v,nvv,vv|mult=2|T=90|D=54": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 346.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use doubled multiplier with extended atom set"
+    },
+    "order=xzy|atoms=n,n2,v|mult=1,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 1423.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "add quadratic term n2 alongside linear n and v"
+    },
+    "order=yxz|atoms=n3,nv,vv|mult=2|T=150|D=90": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 633.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "emphasize cubic and double\u2011v structures"
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=1,2,4|T=200|D=120": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix higher composite atom kinds with varied multipliers"
+    },
+    "order=xzy|atoms=n2,nv,v|mult=1,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 300.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "try mixing quadratic n2 with linear v and mixed nv, scaling by 1 and 3"
     }
   },
   "families": {
@@ -674,6 +709,31 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n2v,vv|mult=2|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2,n2v,nvv,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n,n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n3,nv,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2,nv,v|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
