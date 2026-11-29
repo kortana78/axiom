@@ -2,11 +2,11 @@
   "date": "2026-11-29",
   "providers": {
     "default": {
-      "completion_tokens": 3333,
-      "failures": 3,
-      "last_error": "LLM request failed after retries: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k2jaj0tkffyv99vdq2rk4m48` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5272, Requested 3110. Please try again in 2.865s. Need more tokens? Upgrade to Dev Tier today at https://cons",
-      "prompt_tokens": 10035,
-      "requests": 16
+      "completion_tokens": 4662,
+      "failures": 4,
+      "last_error": "LLM request failed after retries: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k2jaj0tkffyv99vdq2rk4m48` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5598, Requested 2621. Please try again in 1.6425s. Need more tokens? Upgrade to Dev Tier today at https://con",
+      "prompt_tokens": 15203,
+      "requests": 21
     }
   },
   "runs": [
@@ -378,6 +378,33 @@
       "provider": "default",
       "requests": 3,
       "utc": "2026-11-29T07:44:45Z"
+    },
+    {
+      "completion_tokens": 745,
+      "ok": true,
+      "problem": "erdos_straus",
+      "prompt_tokens": 2584,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-11-29T20:43:53Z"
+    },
+    {
+      "completion_tokens": 584,
+      "ok": true,
+      "problem": "erdos_straus",
+      "prompt_tokens": 2584,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-11-29T20:43:54Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "sierpinski_5n",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-11-29T20:43:58Z"
     }
   ]
 }
