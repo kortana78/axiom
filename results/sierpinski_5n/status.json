@@ -15,8 +15,8 @@
   "reduction_statement": "target holds for all n >= 2 if it holds for every prime in the open classes mod 2520",
   "next_frontier": {
     "modulus": 2520,
-    "T": 202,
-    "D": 121,
+    "T": 303,
+    "D": 181,
     "open": 2
   },
   "history": [
@@ -181,6 +181,17 @@
       "relevant": 580,
       "T": 135,
       "D": 81,
+      "shards_merged": 3,
+      "rejected_families": 0,
+      "note": "no progress: grammar enlarged"
+    },
+    {
+      "utc": "2026-11-29T08:29:46Z",
+      "modulus": 2520,
+      "open": 2,
+      "relevant": 580,
+      "T": 202,
+      "D": 121,
       "shards_merged": 3,
       "rejected_families": 0,
       "note": "no progress: grammar enlarged"
