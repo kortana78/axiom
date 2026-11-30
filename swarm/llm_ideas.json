@@ -965,8 +965,70 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 70,
+      "T": 120,
+      "atoms": [
+        "n2",
+        "n3",
+        "nv"
+      ],
+      "mult": [
+        1,
+        2
+      ],
+      "note": "explore n2,n3,nv with scaling 1,2",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 90,
+      "T": 150,
+      "atoms": [
+        "n",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        3
+      ],
+      "note": "use n,n2v,vv with multiplier 3",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 85,
+      "T": 140,
+      "atoms": [
+        "n2v",
+        "nvv",
+        "v"
+      ],
+      "mult": [
+        1,
+        3
+      ],
+      "note": "combined n2v,nvv,v with mixed multipliers",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": true
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-11-29T20:43:54Z"
+  "updated_utc": "2026-11-30T08:45:16Z"
 }

@@ -24,8 +24,32 @@
       "smooth_bound": 32,
       "source": "llm:openai/gpt-oss-120b",
       "window": 120000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.2,
+      "note": "Extend smooth bound to 29 and slightly enlarge the window to capture triples where rad includes 29, keeping the current quality threshold.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 250000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.3,
+      "note": "Increase the legs_smooth window and raise min_quality to focus on higher-quality candidates while allowing prime 29 in the factor set.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 400000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.25,
+      "note": "Test prime 31 as a smooth bound with a modestly larger window to explore potential improvements in q beyond the current best.",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 300000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-11-26T22:29:57Z"
+  "updated_utc": "2026-11-30T08:45:28Z"
 }
