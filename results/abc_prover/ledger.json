@@ -163,20 +163,66 @@
       "signature": "theorem rad_le (n : \u2115) (h : 0 < n) : Abc.rad n \u2264 n",
       "status": "REJECTED",
       "target_like": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_at": "2026-11-30T16:17:40Z",
+      "id": "sha256:75372ce18a4967d3",
+      "lean": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n := by\n  unfold Abc.rad\n  have hpos : \u2200 p \u2208 n.primeFactors, (0 : \u2115) < p := by\n    intro p hp\n    have hpprime : p.Prime := Nat.prime_of_mem_primeFactors hp\n    exact hpprime.pos\n  have : 0 < n.primeFactors.prod (fun p => p) := by\n    apply Finset.prod_pos\n    intro p hp\n    exact hpos p hp\n  simpa using this",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_pos",
+      "output_tail": "",
+      "rationale": "Shows radical is positive using positivity of primes in the primeFactors finset.",
+      "reason": "Lean accepted the lemma with only allowed axioms",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.8,
+      "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
+      "status": "CHECKED",
+      "target_like": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_at": "2026-11-30T16:17:43Z",
+      "id": "sha256:20facccfc01200ed",
+      "lean": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n := by\n  unfold Abc.rad\n  simpa using Nat.prod_primeFactors_dvd n",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_dvd",
+      "output_tail": "",
+      "rationale": "Uses existing lemma that the product of distinct prime factors divides the number.",
+      "reason": "Lean accepted the lemma with only allowed axioms",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.9,
+      "signature": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n",
+      "status": "CHECKED",
+      "target_like": false
     }
   ],
   "comment": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "stats": {
-    "checked": 3,
+    "checked": 5,
     "rejected": 5,
     "routes": {
       "definitions": {
-        "checked": 3,
+        "checked": 5,
         "rejected": 5
       }
     },
     "target_attempts": 0,
-    "total": 8
+    "total": 10
   },
-  "updated_utc": "2026-11-27T14:56:53Z"
+  "updated_utc": "2026-11-30T16:17:43Z"
 }
