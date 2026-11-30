@@ -391,6 +391,34 @@
       "seconds": 16.2,
       "source": "llm:openai/gpt-oss-120b",
       "note": "add quadratic term n2 alongside linear n and v"
+    },
+    "order=yxz|atoms=n3,nv,vv|mult=2|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1270.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "emphasize cubic and double\u2011v structures"
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=1,2,4|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix higher composite atom kinds with varied multipliers"
+    },
+    "order=xzy|atoms=n2,nv,v|mult=1,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1356.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "try mixing quadratic n2 with linear v and mixed nv, scaling by 1 and 3"
+    },
+    "order=yxz|atoms=n,n2v,vv|mult=2,4|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 75.7,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use base n together with n2v and vv, larger multipliers to explore deeper search space"
     }
   },
   "families": {
@@ -660,6 +688,26 @@
       "hits": 0
     },
     "order=xzy|atoms=n,n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n3,nv,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2,nv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n,n2v,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0

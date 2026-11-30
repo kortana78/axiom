@@ -440,6 +440,20 @@
       "seconds": 300.2,
       "source": "llm:openai/gpt-oss-120b",
       "note": "try mixing quadratic n2 with linear v and mixed nv, scaling by 1 and 3"
+    },
+    "order=yxz|atoms=n,n2v,vv|mult=2,4|T=150|D=90": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 1566.5,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use base n together with n2v and vv, larger multipliers to explore deeper search space"
+    },
+    "order=zyx|atoms=n3,nvv,v|mult=1|T=200|D=120|tie": {
+      "hits": 0,
+      "tested": 2,
+      "seconds": 1133.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "focus on cubic n3 and double\u2011nested nvv with simple v, single multiplier, allow tie for equal priority"
     }
   },
   "families": {
@@ -734,6 +748,16 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,nv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n,n2v,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n3,nvv,v|mult=1|tie": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
