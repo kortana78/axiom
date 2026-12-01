@@ -1027,8 +1027,135 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": true
+    },
+    {
+      "D": 300,
+      "T": 500,
+      "atoms": [
+        "n",
+        "v",
+        "n2v"
+      ],
+      "mult": [
+        1,
+        2
+      ],
+      "note": "combine linear n, variable v and mixed n2v terms",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 350,
+      "T": 600,
+      "atoms": [
+        "n3",
+        "vv",
+        "nvv"
+      ],
+      "mult": [
+        1,
+        3
+      ],
+      "note": "use cubic and double\u2011variable atoms to capture higher residues",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 270,
+      "T": 450,
+      "atoms": [
+        "n",
+        "n2",
+        "n3"
+      ],
+      "mult": [
+        1
+      ],
+      "note": "purely linear powers of n to test simple scaling",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 80,
+      "T": 120,
+      "atoms": [
+        "n2",
+        "v",
+        "nvv"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "mix n2 and nvv with moderate multipliers to target remaining residue classes",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 90,
+      "T": 140,
+      "atoms": [
+        "n3",
+        "nv",
+        "vv"
+      ],
+      "mult": [
+        2,
+        4
+      ],
+      "note": "use higher powers n3 and vv to probe harder primes in open classes",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 100,
+      "T": 160,
+      "atoms": [
+        "n",
+        "n2v",
+        "v"
+      ],
+      "mult": [
+        1,
+        3,
+        5
+      ],
+      "note": "asymmetric multiplier pattern across variables to diversify search space",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-11-30T08:45:16Z"
+  "updated_utc": "2026-12-01T02:41:52Z"
 }

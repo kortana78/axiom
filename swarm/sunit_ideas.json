@@ -242,8 +242,58 @@
       "q": null,
       "rationale": "Introduce a modular sieving step with a small auxiliary prime to discard impossible exponent combinations early when extending to S={2,3,5,11}.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iter": 1000,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "Use p-adic logarithms to bound exponents when adding a fourth prime, reducing lattice dimension before LLL.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "batch_size": 5000,
+        "mod_range": 100000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Apply modular sieving to discard impossible exponent combinations early, enabling handling of larger S.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "target_B": 400.0
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Refine the height bound using recent explicit abc-type estimates to shrink the search space for the current S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-11-29T07:44:45Z"
+  "updated_utc": "2026-12-01T02:42:10Z"
 }
