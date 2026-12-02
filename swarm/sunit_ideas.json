@@ -292,8 +292,57 @@
       "q": null,
       "rationale": "Refine the height bound using recent explicit abc-type estimates to shrink the search space for the current S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "precision": 50
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "Use p-adic logarithms to prune exponent vectors for the added prime 7, reducing lattice dimension before LLL.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "bucket_size": 1000,
+        "max_exponent": 200
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Apply a combinatorial sieve on possible exponent combinations to discard large swaths before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 1.15
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Tighten the height bound B using refined estimates, decreasing the search space for the existing S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-01T02:42:10Z"
+  "updated_utc": "2026-12-02T03:08:33Z"
 }
