@@ -468,6 +468,20 @@
       "seconds": 961.3,
       "source": "llm:openai/gpt-oss-120b",
       "note": "explore higher\u2011degree atoms in a non\u2011standard variable order"
+    },
+    "order=yzx|atoms=n,n2,nv,vv|mult=1,4|T=80|D=48": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1865.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine linear and bilinear atoms with a larger multiplier to broaden search"
+    },
+    "order=xyz|atoms=n2v,n3,vv|mult=2,4|T=110|D=66": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 837.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix cubic n and double\u2011v terms to reach new residue classes"
     }
   },
   "families": {
@@ -782,6 +796,16 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n2,nv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n2v,n3,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
