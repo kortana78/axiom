@@ -341,8 +341,60 @@
       "q": null,
       "rationale": "Tighten the height bound B using refined estimates, decreasing the search space for the existing S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iterations": 5000,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "p\u2011adic logarithms give linear forms in logs that can prune large exponent ranges for the added prime 7.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "modulus": 1000,
+        "window_size": 200000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A sieving stage over small moduli quickly eliminates impossible (a,b,c) triples before deeper lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 10,
+        "max_height": 600
+      },
+      "priority": 1,
+      "q": 3,
+      "rationale": "Banding limits the search to exponent vectors within narrow bands, reducing LLL workload for the extended set S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-02T03:08:33Z"
+  "updated_utc": "2026-12-03T07:54:06Z"
 }

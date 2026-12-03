@@ -1280,8 +1280,136 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 48,
+      "T": 80,
+      "atoms": [
+        "n2",
+        "nv",
+        "v"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "explore mixed n2 and nv contributions with three multipliers",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n3",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        2,
+        5
+      ],
+      "note": "use higher power n3 and double\u2011valued n2v with a larger multiplier",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 72,
+      "T": 120,
+      "atoms": [
+        "n",
+        "n2v",
+        "nvv"
+      ],
+      "mult": [
+        1,
+        4
+      ],
+      "note": "combine basic n with nested n2v and nvv structures",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 72,
+      "T": 120,
+      "atoms": [
+        "n",
+        "n2",
+        "v"
+      ],
+      "mult": [
+        1,
+        2
+      ],
+      "note": "combine linear n, quadratic n2 and a single variable term",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 84,
+      "T": 140,
+      "atoms": [
+        "n3",
+        "nv",
+        "v"
+      ],
+      "mult": [
+        2,
+        3,
+        5
+      ],
+      "note": "use cubic n3 together with mixed n\u00b7v and pure variable terms",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n2v",
+        "vv",
+        "v"
+      ],
+      "mult": [
+        1,
+        4
+      ],
+      "note": "mix quadratic n\u00b7v\u00b2 with double\u2011square vv and a simple variable",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-02T03:08:19Z"
+  "updated_utc": "2026-12-03T07:53:48Z"
 }
