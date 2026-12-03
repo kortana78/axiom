@@ -454,6 +454,27 @@
       "seconds": 1052.0,
       "source": "llm:openai/gpt-oss-120b",
       "note": "mix cubic n and double\u2011v terms to reach new residue classes"
+    },
+    "order=yzx|atoms=n,n2v,n3|mult=1,2|T=130|D=78": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1613.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use linear and cubic components with a double\u2011v factor"
+    },
+    "order=zxy|atoms=n2v,nvv|mult=3|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "focus on pure n2v/nvv interactions to capture remaining primes"
+    },
+    "order=xyz|atoms=n,n2,v|mult=1,2,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1096.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "adds a square term n2 to capture residues where n is a quadratic residue"
     }
   },
   "families": {
@@ -768,6 +789,21 @@
       "hits": 0
     },
     "order=xyz|atoms=n2v,n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n2v,n3|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2v,nvv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2,v|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
