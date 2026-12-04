@@ -475,6 +475,20 @@
       "seconds": 1096.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "adds a square term n2 to capture residues where n is a quadratic residue"
+    },
+    "order=zyx|atoms=n3,nv,vv|mult=1,4|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1660.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "uses cubic n3 to target classes with n \u2261 1 mod 3 and combines with nv, vv"
+    },
+    "order=yxz|atoms=n,nv,nvv|mult=2|T=180|D=108": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1044.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "single multiplier focuses on nvv patterns to reduce search breadth"
     }
   },
   "families": {
@@ -804,6 +818,16 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n3,nv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n,nv,nvv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
