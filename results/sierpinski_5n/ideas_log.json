@@ -517,6 +517,20 @@
       "seconds": 741.8,
       "source": "llm:openai/gpt-oss-120b",
       "note": "single multiplier focuses on nvv patterns to reduce search breadth"
+    },
+    "order=yxz|atoms=n,n2v,vv|mult=1,3|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1816.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix linear n term with n2v and quadratic vv, using a multiplier 3 on the third variable"
+    },
+    "order=zyx|atoms=n3,nv,v|mult=2|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 885.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "explore cubic n3 together with nv and v, applying a uniform scaling factor 2"
     }
   },
   "families": {
@@ -816,7 +830,7 @@
       "hits": 0
     },
     "order=yxz|atoms=n,n2v,vv|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -866,6 +880,11 @@
       "hits": 0
     },
     "order=yxz|atoms=n,nv,nvv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n3,nv,v|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
