@@ -1408,8 +1408,73 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 48,
+      "T": 80,
+      "atoms": [
+        "n",
+        "n2v",
+        "n3"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "increase depth to capture more residue classes",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 42,
+      "T": 70,
+      "atoms": [
+        "n2",
+        "nvv",
+        "v"
+      ],
+      "mult": [
+        1,
+        3
+      ],
+      "note": "reverse variable order to test alternative symmetry",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n",
+        "n2",
+        "nv",
+        "vv"
+      ],
+      "mult": [
+        2,
+        4
+      ],
+      "note": "use larger multipliers to target harder residue classes",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-03T07:53:48Z"
+  "updated_utc": "2026-12-04T08:04:35Z"
 }

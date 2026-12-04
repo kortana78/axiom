@@ -393,8 +393,59 @@
       "q": 3,
       "rationale": "Banding limits the search to exponent vectors within narrow bands, reducing LLL workload for the extended set S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_exponent": 500,
+        "precision": 60
+      },
+      "priority": 1,
+      "q": 2,
+      "rationale": "p-adic logarithms give tighter linear forms in logarithms for the added prime 7, reducing the search space for exponents.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "candidate_ratio": 0.01,
+        "modulus_limit": 10000
+      },
+      "priority": 2,
+      "q": null,
+      "rationale": "A sieving stage modulo small composites can discard most exponent tuples before lattice reduction, making larger S tractable.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 0.8,
+        "use_linear_forms": true
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Improving the explicit height bound via sharper linear forms in logarithms lowers the exponent limits, speeding up the existing LLL lattice search.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-03T07:54:06Z"
+  "updated_utc": "2026-12-04T08:04:54Z"
 }
