@@ -1473,8 +1473,70 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 66,
+      "T": 110,
+      "atoms": [
+        "n2",
+        "nv",
+        "v"
+      ],
+      "mult": [
+        2,
+        3
+      ],
+      "note": "combine n2 with nv and v under order xzy",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 78,
+      "T": 130,
+      "atoms": [
+        "n3",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        1,
+        4
+      ],
+      "note": "use n3, n2v and vv with multipliers 1 and 4 in order yxz",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n",
+        "nvv",
+        "v"
+      ],
+      "mult": [
+        3
+      ],
+      "note": "single multiplier focusing on nvv term in order zxy",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-04T08:04:35Z"
+  "updated_utc": "2026-12-05T08:05:53Z"
 }

@@ -444,8 +444,45 @@
       "q": null,
       "rationale": "Improving the explicit height bound via sharper linear forms in logarithms lowers the exponent limits, speeding up the existing LLL lattice search.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "bound": 1000000.0,
+        "segment_size": 50000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Modular sieving reduces candidate exponent vectors before lattice reduction",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "beta": 0.9,
+        "max_height": 600
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "Sharper height bounds prune the search space for S\u2011unit equations with many primes",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-04T08:04:54Z"
+  "updated_utc": "2026-12-05T08:06:07Z"
 }
