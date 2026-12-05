@@ -17,8 +17,8 @@
   },
   "families": {
     "c_smooth": {
-      "next": 3551027,
-      "width": 739821,
+      "next": 4290848,
+      "width": 887785,
       "exhausted": false
     },
     "legs_smooth": {
@@ -27,5 +27,5 @@
       "exhausted": true
     }
   },
-  "batch": 18
+  "batch": 19
 }
