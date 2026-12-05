@@ -545,6 +545,20 @@
       "seconds": 694.2,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use n2 for first denominator scaling and threefold multiplier"
+    },
+    "order=zyx|atoms=n2v,n3,vv|mult=2|T=130|D=78": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1774.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "exploit n3 term with double multiplier to target remaining residue classes"
+    },
+    "order=xzy|atoms=n,n2v,nvv|mult=1,2,4|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 931.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combined multipliers to broaden coverage of open classes"
     }
   },
   "families": {
@@ -909,6 +923,16 @@
       "hits": 0
     },
     "order=yxz|atoms=n2,nv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n2v,n3,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n,n2v,nvv|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
