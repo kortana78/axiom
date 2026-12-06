@@ -573,6 +573,34 @@
       "seconds": 853.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use nvv alongside n and v, scaling x and z differently"
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=1,5|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "explore n2v/nvv/v with a strong multiplier on y to cover remaining residue classes"
+    },
+    "order=zyx|atoms=n,n3,vv|mult=1,2|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2082.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "include cubic term and double v to explore new coefficient patterns"
+    },
+    "order=xzy|atoms=n2v,nvv,v|mult=3|T=160|D=96": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "single multiplier focusing on mixed quadratic\u2013v terms"
+    },
+    "order=yzx|atoms=n,n2v,nv|mult=1,4|T=180|D=108|tie": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 623.0,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "test larger multiplier on mixed atom to break symmetry"
     }
   },
   "families": {
@@ -952,6 +980,26 @@
       "hits": 0
     },
     "order=yxz|atoms=n,nvv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n2v,nvv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n,n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2v,nvv,v|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n2v,nv|mult=2|tie": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
