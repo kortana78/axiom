@@ -1535,8 +1535,134 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 90,
+      "T": 140,
+      "atoms": [
+        "n",
+        "n2v",
+        "v"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "basic ordering with mixed n\u2011type and v\u2011type atoms",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 100,
+      "T": 160,
+      "atoms": [
+        "n3",
+        "nv",
+        "nvv"
+      ],
+      "mult": [
+        2,
+        3
+      ],
+      "note": "use higher n\u2011powers together with mixed nv atoms",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 110,
+      "T": 180,
+      "atoms": [
+        "n2",
+        "vv",
+        "nvv"
+      ],
+      "mult": [
+        1,
+        4
+      ],
+      "note": "focus on vv\u2011type atoms and a single n2 factor",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 150,
+      "T": 250,
+      "atoms": [
+        "n2",
+        "v",
+        "nv"
+      ],
+      "mult": [
+        2,
+        3
+      ],
+      "note": "mix n2 with v and nv using moderate multipliers to diversify search",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 180,
+      "T": 300,
+      "atoms": [
+        "n3",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        1,
+        5
+      ],
+      "note": "apply larger multiplier to vv to probe deeper configurations",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 132,
+      "T": 220,
+      "atoms": [
+        "n",
+        "n2",
+        "nvv"
+      ],
+      "mult": [
+        3
+      ],
+      "note": "single multiplier focusing on pure n\u2011type atoms for a streamlined search",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-05T08:05:53Z"
+  "updated_utc": "2026-12-06T07:52:21Z"
 }
