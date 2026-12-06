@@ -531,6 +531,20 @@
       "seconds": 1242.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "combined multipliers to broaden coverage of open classes"
+    },
+    "order=xzy|atoms=n2,n3,vv|mult=1,4|T=180|D=100": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1722.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "try a mixed n3/vv/n2 pattern with a larger multiplier on the middle variable"
+    },
+    "order=yxz|atoms=n,nvv,v|mult=2,3|T=160|D=80": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 992.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use nvv alongside n and v, scaling x and z differently"
     }
   },
   "families": {
@@ -835,7 +849,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,n3,vv|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -895,6 +909,11 @@
       "hits": 0
     },
     "order=xzy|atoms=n,n2v,nvv|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n,nvv,v|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
