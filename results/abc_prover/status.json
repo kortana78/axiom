@@ -7,14 +7,14 @@
     "iut",
     "szpiro"
   ],
-  "rejected_lemmas": 5,
+  "rejected_lemmas": 7,
   "routes": {
     "definitions": {
       "checked": 5,
-      "rejected": 5
+      "rejected": 7
     }
   },
   "target_attempts": 0,
-  "updated_utc": "2026-11-30T16:17:43Z",
+  "updated_utc": "2026-12-07T16:25:27Z",
   "verdict": "NO_PROOF"
 }

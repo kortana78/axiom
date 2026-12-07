@@ -209,20 +209,58 @@
       "signature": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n",
       "status": "CHECKED",
       "target_like": false
+    },
+    {
+      "axioms": [],
+      "checked_at": "2026-12-07T16:25:25Z",
+      "id": "sha256:b2c98bdcdd22361b",
+      "lean": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n := by\n  dsimp [Abc.rad]\n  simpa using Nat.primeFactors_prod (n := n)",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_dvd",
+      "output_tail": "/tmp/axiom_abc_prover_2rdtph22/Abc/Attempt.lean:10:36: error: Invalid argument name `n` for function `Nat.primeFactors_prod`\n\nHint: Perhaps you meant one of the following parameter names:\n  \u2022 `s`: n\u0335s\u0332\n  \u2022 `hs`: n\u0335h\u0332s\u0332\n'AbcProver.rad_dvd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+      "rationale": "Shows the radical divides the original number using the existing Nat.primeFactors_prod lemma.",
+      "reason": "Lean rejected the lemma: /tmp/axiom_abc_prover_2rdtph22/Abc/Attempt.lean:10:36: error: Invalid argument name `n` for function `Nat.primeFactors_prod`",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 1.9,
+      "signature": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n",
+      "status": "REJECTED",
+      "target_like": false
+    },
+    {
+      "axioms": [],
+      "checked_at": "2026-12-07T16:25:27Z",
+      "id": "sha256:57365fce5f8c426c",
+      "lean": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n := by\n  have hdiv : Abc.rad n \u2223 n := rad_dvd n\n  exact Nat.pos_of_dvd_of_pos h hdiv",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_pos",
+      "output_tail": "/tmp/axiom_abc_prover_2rdtph22/Abc/Attempt.lean:9:31: error(lean.unknownIdentifier): Unknown identifier `rad_dvd`\n/tmp/axiom_abc_prover_2rdtph22/Abc/Attempt.lean:10:32: error: Application type mismatch: The argument\n  hdiv\nhas type\n  Abc.rad n \u2223 n\nbut is expected to have type\n  0 < ?m.15\nin the application\n  Nat.pos_of_dvd_of_pos ?m.16 hdiv\n'AbcProver.rad_pos' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+      "rationale": "Positivity follows from rad_dvd and the fact a divisor of a positive number is positive.",
+      "reason": "Lean rejected the lemma: /tmp/axiom_abc_prover_2rdtph22/Abc/Attempt.lean:10:32: error: Application type mismatch: The argument",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 1.8,
+      "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
+      "status": "REJECTED",
+      "target_like": false
     }
   ],
   "comment": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "stats": {
     "checked": 5,
-    "rejected": 5,
+    "rejected": 7,
     "routes": {
       "definitions": {
         "checked": 5,
-        "rejected": 5
+        "rejected": 7
       }
     },
     "target_attempts": 0,
-    "total": 10
+    "total": 12
   },
-  "updated_utc": "2026-11-30T16:17:43Z"
+  "updated_utc": "2026-12-07T16:25:27Z"
 }
