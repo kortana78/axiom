@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "providers": {
     "default": {
-      "completion_tokens": 1376,
+      "completion_tokens": 1392,
       "failures": 6,
-      "last_error": "LLM request failed after retries: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k2jaj0tkffyv99vdq2rk4m48` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5886, Requested 2278. Please try again in 1.23s. Need more tokens? Upgrade to Dev Tier today at https://conso",
-      "prompt_tokens": 7604,
+      "last_error": "LLM request failed after retries: HTTP 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01k2jaj0tkffyv99vdq2rk4m48` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5907, Requested 2396. Please try again in 2.2725s. Need more tokens? Upgrade to Dev Tier today at https://con",
+      "prompt_tokens": 6584,
       "requests": 20
     }
   },
@@ -918,6 +918,78 @@
       "provider": "default",
       "requests": 3,
       "utc": "2026-12-06T07:52:34Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "erdos_straus",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:39Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "erdos_straus",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:40Z"
+    },
+    {
+      "completion_tokens": 900,
+      "ok": true,
+      "problem": "sierpinski_5n",
+      "prompt_tokens": 4599,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-12-07T08:37:41Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "sierpinski_5n",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:44Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "abc",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:48Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "abc",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:51Z"
+    },
+    {
+      "completion_tokens": 492,
+      "ok": true,
+      "problem": "sunit_2_3_5",
+      "prompt_tokens": 1985,
+      "provider": "default",
+      "requests": 1,
+      "utc": "2026-12-07T08:37:52Z"
+    },
+    {
+      "completion_tokens": 0,
+      "ok": false,
+      "problem": "sunit_2_3_5",
+      "prompt_tokens": 0,
+      "provider": "default",
+      "requests": 3,
+      "utc": "2026-12-07T08:37:55Z"
     }
   ]
 }

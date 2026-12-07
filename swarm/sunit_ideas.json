@@ -481,8 +481,59 @@
       "q": null,
       "rationale": "Sharper height bounds prune the search space for S\u2011unit equations with many primes",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_exponent": 500,
+        "precision": 40
+      },
+      "priority": 1,
+      "q": 2,
+      "rationale": "p-adic logarithms give linear forms with small denominators, helping prune exponent ranges for a modestly larger S.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        11,
+        13
+      ],
+      "method": "sieving",
+      "parameters": {
+        "bucket_size": 200,
+        "modulus": 1000
+      },
+      "priority": 2,
+      "q": null,
+      "rationale": "A congruence sieve reduces the search space before applying LLL, making |S|=5 tractable.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 0.12,
+        "height_limit": 550
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Refining the height bound with narrow bands can cut the lattice search for the current S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-05T08:06:07Z"
+  "updated_utc": "2026-12-07T08:37:55Z"
 }
