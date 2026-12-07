@@ -573,6 +573,20 @@
       "seconds": 1069.1,
       "source": "llm:openai/gpt-oss-120b",
       "note": "test larger multiplier on mixed atom to break symmetry"
+    },
+    "order=zxy|atoms=n2,nv,vv|mult=2,5|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1912.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine quadratic and double v with varied multipliers"
+    },
+    "order=xyz|atoms=n,n2,v|mult=1,2|T=250|D=150": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 802.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "add quadratic n2 term to capture scaling patterns not seen with linear atoms"
     }
   },
   "families": {
@@ -962,6 +976,16 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n2v,nv|mult=2|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2,nv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2,v|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
