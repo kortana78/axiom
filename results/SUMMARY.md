@@ -4,7 +4,7 @@
 
 proof alarm: OPEN — lean/Abc/Proof.lean is absent; abc remains OPEN
 
-updated 2026-12-07 09:25 UTC
+updated 2026-12-07 16:25 UTC
 
 ## Witness reductions
 
@@ -36,12 +36,10 @@ updated 2026-12-07 09:25 UTC
 
 ## ABC proof attempts (lemmas only, not abc)
 
-checked lemmas: 5; rejected: 5; a checked lemma is not a proof of Abc.Statement.
+checked lemmas: 5; rejected: 7; a checked lemma is not a proof of Abc.Statement.
 
 | lemma | route | status | axioms | checked at |
 |---|---|---|---|---|
-| rad_pos | definitions | REJECTED | none | 2026-11-27T12:31:47Z |
-| rad_mul | definitions | REJECTED | none | 2026-11-27T12:33:21Z |
 | rad_dvd | definitions | REJECTED | none | 2026-11-27T12:56:09Z |
 | rad_le | definitions | REJECTED | none | 2026-11-27T12:57:40Z |
 | rad_dvd | definitions | CHECKED | propext, Classical.choice, Quot.sound | 2026-11-27T13:01:38Z |
@@ -50,6 +48,8 @@ checked lemmas: 5; rejected: 5; a checked lemma is not a proof of Abc.Statement.
 | rad_le | definitions | REJECTED | none | 2026-11-27T14:56:53Z |
 | rad_pos | definitions | CHECKED | propext, Classical.choice, Quot.sound | 2026-11-30T16:17:40Z |
 | rad_dvd | definitions | CHECKED | propext, Classical.choice, Quot.sound | 2026-11-30T16:17:43Z |
+| rad_dvd | definitions | REJECTED | none | 2026-12-07T16:25:25Z |
+| rad_pos | definitions | REJECTED | none | 2026-12-07T16:25:27Z |
 
 ## ABC prover fleet (24/7, lemmas only, not abc)
 
