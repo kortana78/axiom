@@ -587,6 +587,20 @@
       "seconds": 802.6,
       "source": "llm:openai/gpt-oss-120b",
       "note": "add quadratic n2 term to capture scaling patterns not seen with linear atoms"
+    },
+    "order=yzx|atoms=n,nv,vv|mult=1,3|T=300|D=180|tie": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1885.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix linear and quadratic v\u2011terms to explore interactions across variable orderings"
+    },
+    "order=zxy|atoms=n2v,n3,nvv|mult=2|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 828.5,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "target higher-degree atoms for large prime residues in the remaining classes"
     }
   },
   "families": {
@@ -986,6 +1000,16 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,nv,vv|mult=2|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2v,n3,nvv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
