@@ -629,6 +629,20 @@
       "seconds": 591.3,
       "source": "llm:openai/gpt-oss-120b",
       "note": "target higher-degree atoms for large prime residues in the remaining classes"
+    },
+    "order=yxz|atoms=n2,n3,nv|mult=1,2|T=120|D=70": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2108.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "explore n2,n3,nv with scaling 1,2"
+    },
+    "order=zyx|atoms=n,n2v,vv|mult=3|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 595.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use n,n2v,vv with multiplier 3"
     }
   },
   "families": {
@@ -1048,6 +1062,16 @@
       "hits": 0
     },
     "order=zxy|atoms=n2v,n3,nvv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n2,n3,nv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n,n2v,vv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0

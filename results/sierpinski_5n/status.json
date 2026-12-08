@@ -73,8 +73,8 @@
   "reduction_statement": "target holds for all n >= 2 if it holds for every prime in the open classes mod 360360",
   "next_frontier": {
     "modulus": 360360,
-    "T": 40,
-    "D": 24,
+    "T": 60,
+    "D": 36,
     "open": 163
   },
   "history": [
@@ -396,6 +396,17 @@
       "shards_merged": 3,
       "rejected_families": 0,
       "note": "progress at current grammar"
+    },
+    {
+      "utc": "2026-12-08T19:35:49Z",
+      "modulus": 360360,
+      "open": 163,
+      "relevant": 69126,
+      "T": 40,
+      "D": 24,
+      "shards_merged": 3,
+      "rejected_families": 0,
+      "note": "no progress: grammar enlarged"
     }
   ]
 }
