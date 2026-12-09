@@ -532,8 +532,42 @@
       "q": null,
       "rationale": "Refining the height bound with narrow bands can cut the lattice search for the current S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "max_height": 600,
+        "segment_size": 100000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A segmented sieve combined with congruence filtering can discard most exponent tuples early for |S|>3.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "linear_forms",
+      "parameters": {
+        "bound_factor": 0.85,
+        "use_minkowski": true
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Refining the height bound via sharper linear form estimates shrinks the lattice, speeding up the existing LLL step.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-07T08:37:55Z"
+  "updated_utc": "2026-12-09T11:44:39Z"
 }
