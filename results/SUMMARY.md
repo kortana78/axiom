@@ -4,7 +4,7 @@
 
 proof alarm: OPEN — lean/Abc/Proof.lean is absent; abc remains OPEN
 
-updated 2026-12-08 19:38 UTC
+updated 2026-12-09 12:30 UTC
 
 ## Witness reductions
 
@@ -17,7 +17,7 @@ updated 2026-12-08 19:38 UTC
 
 | problem | status | c max | best q | records | last note | Lean |
 |---|---|---|---|---|---|---|
-| abc | search only: 200 verified triples; best q=1.629912; no proof of abc | 100,000,000 | 1.629912 | 200 | best 2 + 6436341 = 6436343 (rad 15042); c_smooth advanced to 13106479 | Lean accepted 200/200 lemmas |
+| abc | search only: 200 verified triples; best q=1.629912; no proof of abc | 100,000,000 | 1.629912 | 200 | best 2 + 6436341 = 6436343 (rad 15042); c_smooth incomplete; width 2650910 -> 1855636 | Lean accepted 200/200 lemmas |
 
 ## S-unit certificates (finite completeness, not abc)
 

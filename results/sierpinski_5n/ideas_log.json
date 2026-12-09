@@ -643,6 +643,27 @@
       "seconds": 595.6,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use n,n2v,vv with multiplier 3"
+    },
+    "order=xzy|atoms=n2v,nvv,v|mult=1,3|T=140|D=85|tie": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combined n2v,nvv,v with mixed multipliers"
+    },
+    "order=xyz|atoms=n,n2v,v|mult=1,2|T=500|D=300": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2556.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine linear n, variable v and mixed n2v terms"
+    },
+    "order=xyz|atoms=n3,nvv,vv|mult=1,3|T=600|D=350": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 183.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use cubic and double\u2011variable atoms to capture higher residues"
     }
   },
   "families": {
@@ -1072,6 +1093,21 @@
       "hits": 0
     },
     "order=zyx|atoms=n,n2v,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2v,nvv,v|mult=2|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2v,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n3,nvv,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
