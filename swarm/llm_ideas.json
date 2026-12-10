@@ -1661,8 +1661,69 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 72,
+      "T": 120,
+      "atoms": [
+        "n",
+        "n2v",
+        "v"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "include n2v to capture mixed linear terms",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n3",
+        "nv"
+      ],
+      "mult": [
+        2,
+        1
+      ],
+      "note": "larger multiplier on first variable may reach harder residues",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 48,
+      "T": 80,
+      "atoms": [
+        "n2",
+        "vv"
+      ],
+      "mult": [
+        1
+      ],
+      "note": "single multiplier with symmetric atom set to test balance",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": true
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-06T07:52:21Z"
+  "updated_utc": "2026-12-10T03:22:47Z"
 }
