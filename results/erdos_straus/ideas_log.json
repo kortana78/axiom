@@ -629,6 +629,13 @@
       "seconds": 2750.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "combine linear n, variable v and mixed n2v terms"
+    },
+    "order=xyz|atoms=n3,nvv,vv|mult=1,3|T=600|D=350": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2715.8,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use cubic and double\u2011variable atoms to capture higher residues"
     }
   },
   "families": {
@@ -1058,6 +1065,11 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2v,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n3,nvv,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
