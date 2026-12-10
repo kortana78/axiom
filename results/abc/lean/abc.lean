@@ -244,166 +244,166 @@ theorem rec_057_coprime : Nat.Coprime 119232 40234375 := by decide
 theorem rec_058_add : 729 + 29984039 = 29984768 := by norm_num
 theorem rec_058_coprime : Nat.Coprime 729 29984039 := by decide
 
+/-- a=16105100, b=26941621, c=43046721, rad(abc)=528990, q=1.333801. -/
+theorem rec_059_add : 16105100 + 26941621 = 43046721 := by norm_num
+theorem rec_059_coprime : Nat.Coprime 16105100 26941621 := by decide
+
 /-- a=4508, b=1948617, c=1953125, rad(abc)=53130, q=1.331276. -/
-theorem rec_059_add : 4508 + 1948617 = 1953125 := by norm_num
-theorem rec_059_coprime : Nat.Coprime 4508 1948617 := by decide
+theorem rec_060_add : 4508 + 1948617 = 1953125 := by norm_num
+theorem rec_060_coprime : Nat.Coprime 4508 1948617 := by decide
 
 /-- a=164025, b=40353607, c=40517632, rad(abc)=519330, q=1.331068. -/
-theorem rec_060_add : 164025 + 40353607 = 40517632 := by norm_num
-theorem rec_060_coprime : Nat.Coprime 164025 40353607 := by decide
+theorem rec_061_add : 164025 + 40353607 = 40517632 := by norm_num
+theorem rec_061_coprime : Nat.Coprime 164025 40353607 := by decide
 
 /-- a=12265625, b=39617584, c=51883209, rad(abc)=626430, q=1.330895. -/
-theorem rec_061_add : 12265625 + 39617584 = 51883209 := by norm_num
-theorem rec_061_coprime : Nat.Coprime 12265625 39617584 := by decide
+theorem rec_062_add : 12265625 + 39617584 = 51883209 := by norm_num
+theorem rec_062_coprime : Nat.Coprime 12265625 39617584 := by decide
 
 /-- a=9583, b=524288, c=533871, rad(abc)=20202, q=1.330293. -/
-theorem rec_062_add : 9583 + 524288 = 533871 := by norm_num
-theorem rec_062_coprime : Nat.Coprime 9583 524288 := by decide
+theorem rec_063_add : 9583 + 524288 = 533871 := by norm_num
+theorem rec_063_coprime : Nat.Coprime 9583 524288 := by decide
 
 /-- a=2367, b=5764801, c=5767168, rad(abc)=121506, q=1.329695. -/
-theorem rec_063_add : 2367 + 5764801 = 5767168 := by norm_num
-theorem rec_063_coprime : Nat.Coprime 2367 5764801 := by decide
+theorem rec_064_add : 2367 + 5764801 = 5767168 := by norm_num
+theorem rec_064_coprime : Nat.Coprime 2367 5764801 := by decide
 
 /-- a=131072, b=221875, c=352947, rad(abc)=14910, q=1.329277. -/
-theorem rec_064_add : 131072 + 221875 = 352947 := by norm_num
-theorem rec_064_coprime : Nat.Coprime 131072 221875 := by decide
+theorem rec_065_add : 131072 + 221875 = 352947 := by norm_num
+theorem rec_065_coprime : Nat.Coprime 131072 221875 := by decide
 
 /-- a=7, b=32761, c=32768, rad(abc)=2534, q=1.326588. -/
-theorem rec_065_add : 7 + 32761 = 32768 := by norm_num
-theorem rec_065_coprime : Nat.Coprime 7 32761 := by decide
+theorem rec_066_add : 7 + 32761 = 32768 := by norm_num
+theorem rec_066_coprime : Nat.Coprime 7 32761 := by decide
 
 /-- a=2048, b=97970133, c=97972181, rad(abc)=1081506, q=1.324339. -/
-theorem rec_066_add : 2048 + 97970133 = 97972181 := by norm_num
-theorem rec_066_coprime : Nat.Coprime 2048 97970133 := by decide
+theorem rec_067_add : 2048 + 97970133 = 97972181 := by norm_num
+theorem rec_067_coprime : Nat.Coprime 2048 97970133 := by decide
 
 /-- a=1, b=59048, c=59049, rad(abc)=4026, q=1.323545. -/
-theorem rec_067_add : 1 + 59048 = 59049 := by norm_num
-theorem rec_067_coprime : Nat.Coprime 1 59048 := by decide
+theorem rec_068_add : 1 + 59048 = 59049 := by norm_num
+theorem rec_068_coprime : Nat.Coprime 1 59048 := by decide
 
 /-- a=95, b=279841, c=279936, rad(abc)=13110, q=1.322871. -/
-theorem rec_068_add : 95 + 279841 = 279936 := by norm_num
-theorem rec_068_coprime : Nat.Coprime 95 279841 := by decide
+theorem rec_069_add : 95 + 279841 = 279936 := by norm_num
+theorem rec_069_coprime : Nat.Coprime 95 279841 := by decide
 
 /-- a=4375, b=4782969, c=4787344, rad(abc)=114870, q=1.320123. -/
-theorem rec_069_add : 4375 + 4782969 = 4787344 := by norm_num
-theorem rec_069_coprime : Nat.Coprime 4375 4782969 := by decide
+theorem rec_070_add : 4375 + 4782969 = 4787344 := by norm_num
+theorem rec_070_coprime : Nat.Coprime 4375 4782969 := by decide
 
 /-- a=1024, b=48828125, c=48829149, rad(abc)=669810, q=1.319729. -/
-theorem rec_070_add : 1024 + 48828125 = 48829149 := by norm_num
-theorem rec_070_coprime : Nat.Coprime 1024 48828125 := by decide
+theorem rec_071_add : 1024 + 48828125 = 48829149 := by norm_num
+theorem rec_071_coprime : Nat.Coprime 1024 48828125 := by decide
 
 /-- a=1, b=5831, c=5832, rad(abc)=714, q=1.319627. -/
-theorem rec_071_add : 1 + 5831 = 5832 := by norm_num
-theorem rec_071_coprime : Nat.Coprime 1 5831 := by decide
+theorem rec_072_add : 1 + 5831 = 5832 := by norm_num
+theorem rec_072_coprime : Nat.Coprime 1 5831 := by decide
 
 /-- a=211, b=5000000, c=5000211, rad(abc)=120270, q=1.318658. -/
-theorem rec_072_add : 211 + 5000000 = 5000211 := by norm_num
-theorem rec_072_coprime : Nat.Coprime 211 5000000 := by decide
+theorem rec_073_add : 211 + 5000000 = 5000211 := by norm_num
+theorem rec_073_coprime : Nat.Coprime 211 5000000 := by decide
 
 /-- a=1, b=512, c=513, rad(abc)=114, q=1.317571. -/
-theorem rec_073_add : 1 + 512 = 513 := by norm_num
-theorem rec_073_coprime : Nat.Coprime 1 512 := by decide
+theorem rec_074_add : 1 + 512 = 513 := by norm_num
+theorem rec_074_coprime : Nat.Coprime 1 512 := by decide
 
 /-- a=49, b=5767119, c=5767168, rad(abc)=135366, q=1.317539. -/
-theorem rec_074_add : 49 + 5767119 = 5767168 := by norm_num
-theorem rec_074_coprime : Nat.Coprime 49 5767119 := by decide
+theorem rec_075_add : 49 + 5767119 = 5767168 := by norm_num
+theorem rec_075_coprime : Nat.Coprime 49 5767119 := by decide
 
 /-- a=19321, b=17915904, c=17935225, rad(abc)=321090, q=1.317269. -/
-theorem rec_075_add : 19321 + 17915904 = 17935225 := by norm_num
-theorem rec_075_coprime : Nat.Coprime 19321 17915904 := by decide
+theorem rec_076_add : 19321 + 17915904 = 17935225 := by norm_num
+theorem rec_076_coprime : Nat.Coprime 19321 17915904 := by decide
 
 /-- a=495532, b=39858075, c=40353607, rad(abc)=605010, q=1.315495. -/
-theorem rec_076_add : 495532 + 39858075 = 40353607 := by norm_num
-theorem rec_076_coprime : Nat.Coprime 495532 39858075 := by decide
+theorem rec_077_add : 495532 + 39858075 = 40353607 := by norm_num
+theorem rec_077_coprime : Nat.Coprime 495532 39858075 := by decide
 
 /-- a=2476099, b=5451776, c=7927875, rad(abc)=181830, q=1.311710. -/
-theorem rec_077_add : 2476099 + 5451776 = 7927875 := by norm_num
-theorem rec_077_coprime : Nat.Coprime 2476099 5451776 := by decide
+theorem rec_078_add : 2476099 + 5451776 = 7927875 := by norm_num
+theorem rec_078_coprime : Nat.Coprime 2476099 5451776 := by decide
 
 /-- a=729, b=6864896, c=6865625, rad(abc)=163410, q=1.311397. -/
-theorem rec_078_add : 729 + 6864896 = 6865625 := by norm_num
-theorem rec_078_coprime : Nat.Coprime 729 6864896 := by decide
+theorem rec_079_add : 729 + 6864896 = 6865625 := by norm_num
+theorem rec_079_coprime : Nat.Coprime 729 6864896 := by decide
 
 /-- a=1, b=242, c=243, rad(abc)=66, q=1.311101. -/
-theorem rec_079_add : 1 + 242 = 243 := by norm_num
-theorem rec_079_coprime : Nat.Coprime 1 242 := by decide
+theorem rec_080_add : 1 + 242 = 243 := by norm_num
+theorem rec_080_coprime : Nat.Coprime 1 242 := by decide
 
 /-- a=371293, b=28588707, c=28960000, rad(abc)=494130, q=1.310503. -/
-theorem rec_080_add : 371293 + 28588707 = 28960000 := by norm_num
-theorem rec_080_coprime : Nat.Coprime 371293 28588707 := by decide
+theorem rec_081_add : 371293 + 28588707 = 28960000 := by norm_num
+theorem rec_081_coprime : Nat.Coprime 371293 28588707 := by decide
 
 /-- a=12005, b=161051, c=173056, rad(abc)=10010, q=1.309405. -/
-theorem rec_081_add : 12005 + 161051 = 173056 := by norm_num
-theorem rec_081_coprime : Nat.Coprime 12005 161051 := by decide
+theorem rec_082_add : 12005 + 161051 = 173056 := by norm_num
+theorem rec_082_coprime : Nat.Coprime 12005 161051 := by decide
 
 /-- a=203125, b=38336139, c=38539264, rad(abc)=643110, q=1.306049. -/
-theorem rec_082_add : 203125 + 38336139 = 38539264 := by norm_num
-theorem rec_082_coprime : Nat.Coprime 203125 38336139 := by decide
+theorem rec_083_add : 203125 + 38336139 = 38539264 := by norm_num
+theorem rec_083_coprime : Nat.Coprime 203125 38336139 := by decide
 
 /-- a=7424, b=1586899, c=1594323, rad(abc)=56202, q=1.305874. -/
-theorem rec_083_add : 7424 + 1586899 = 1594323 := by norm_num
-theorem rec_083_coprime : Nat.Coprime 7424 1586899 := by decide
+theorem rec_084_add : 7424 + 1586899 = 1594323 := by norm_num
+theorem rec_084_coprime : Nat.Coprime 7424 1586899 := by decide
 
 /-- a=768, b=1127357, c=1128125, rad(abc)=43890, q=1.303723. -/
-theorem rec_084_add : 768 + 1127357 = 1128125 := by norm_num
-theorem rec_084_coprime : Nat.Coprime 768 1127357 := by decide
+theorem rec_085_add : 768 + 1127357 = 1128125 := by norm_num
+theorem rec_085_coprime : Nat.Coprime 768 1127357 := by decide
 
 /-- a=2744, b=2476099, c=2478843, rad(abc)=80598, q=1.303267. -/
-theorem rec_085_add : 2744 + 2476099 = 2478843 := by norm_num
-theorem rec_085_coprime : Nat.Coprime 2744 2476099 := by decide
+theorem rec_086_add : 2744 + 2476099 = 2478843 := by norm_num
+theorem rec_086_coprime : Nat.Coprime 2744 2476099 := by decide
 
 /-- a=2033647, b=69605649, c=71639296, rad(abc)=1094478, q=1.300693. -/
-theorem rec_086_add : 2033647 + 69605649 = 71639296 := by norm_num
-theorem rec_086_coprime : Nat.Coprime 2033647 69605649 := by decide
+theorem rec_087_add : 2033647 + 69605649 = 71639296 := by norm_num
+theorem rec_087_coprime : Nat.Coprime 2033647 69605649 := by decide
 
 /-- a=5120, b=47293129, c=47298249, rad(abc)=798330, q=1.300340. -/
-theorem rec_087_add : 5120 + 47293129 = 47298249 := by norm_num
-theorem rec_087_coprime : Nat.Coprime 5120 47293129 := by decide
+theorem rec_088_add : 5120 + 47293129 = 47298249 := by norm_num
+theorem rec_088_coprime : Nat.Coprime 5120 47293129 := by decide
 
 /-- a=874577, b=2250423, c=3125000, rad(abc)=99330, q=1.299729. -/
-theorem rec_088_add : 874577 + 2250423 = 3125000 := by norm_num
-theorem rec_088_coprime : Nat.Coprime 874577 2250423 := by decide
+theorem rec_089_add : 874577 + 2250423 = 3125000 := by norm_num
+theorem rec_089_coprime : Nat.Coprime 874577 2250423 := by decide
 
 /-- a=9961472, b=26795437, c=36756909, rad(abc)=679098, q=1.297227. -/
-theorem rec_089_add : 9961472 + 26795437 = 36756909 := by norm_num
-theorem rec_089_coprime : Nat.Coprime 9961472 26795437 := by decide
+theorem rec_090_add : 9961472 + 26795437 = 36756909 := by norm_num
+theorem rec_090_coprime : Nat.Coprime 9961472 26795437 := by decide
 
 /-- a=5, b=1024, c=1029, rad(abc)=210, q=1.297214. -/
-theorem rec_090_add : 5 + 1024 = 1029 := by norm_num
-theorem rec_090_coprime : Nat.Coprime 5 1024 := by decide
+theorem rec_091_add : 5 + 1024 = 1029 := by norm_num
+theorem rec_091_coprime : Nat.Coprime 5 1024 := by decide
 
 /-- a=12672, b=117649, c=130321, rad(abc)=8778, q=1.297109. -/
-theorem rec_091_add : 12672 + 117649 = 130321 := by norm_num
-theorem rec_091_coprime : Nat.Coprime 12672 117649 := by decide
+theorem rec_092_add : 12672 + 117649 = 130321 := by norm_num
+theorem rec_092_coprime : Nat.Coprime 12672 117649 := by decide
 
 /-- a=81, b=134375, c=134456, rad(abc)=9030, q=1.296508. -/
-theorem rec_092_add : 81 + 134375 = 134456 := by norm_num
-theorem rec_092_coprime : Nat.Coprime 81 134375 := by decide
+theorem rec_093_add : 81 + 134375 = 134456 := by norm_num
+theorem rec_093_coprime : Nat.Coprime 81 134375 := by decide
 
 /-- a=8, b=4826809, c=4826817, rad(abc)=143754, q=1.295881. -/
-theorem rec_093_add : 8 + 4826809 = 4826817 := by norm_num
-theorem rec_093_coprime : Nat.Coprime 8 4826809 := by decide
+theorem rec_094_add : 8 + 4826809 = 4826817 := by norm_num
+theorem rec_094_coprime : Nat.Coprime 8 4826809 := by decide
 
 /-- a=331157, b=14348907, c=14680064, rad(abc)=339234, q=1.295855. -/
-theorem rec_094_add : 331157 + 14348907 = 14680064 := by norm_num
-theorem rec_094_coprime : Nat.Coprime 331157 14348907 := by decide
+theorem rec_095_add : 331157 + 14348907 = 14680064 := by norm_num
+theorem rec_095_coprime : Nat.Coprime 331157 14348907 := by decide
 
 /-- a=32768, b=859375, c=892143, rad(abc)=39270, q=1.295245. -/
-theorem rec_095_add : 32768 + 859375 = 892143 := by norm_num
-theorem rec_095_coprime : Nat.Coprime 32768 859375 := by decide
+theorem rec_096_add : 32768 + 859375 = 892143 := by norm_num
+theorem rec_096_coprime : Nat.Coprime 32768 859375 := by decide
 
 /-- a=8107, b=5242880, c=5250987, rad(abc)=154770, q=1.294922. -/
-theorem rec_096_add : 8107 + 5242880 = 5250987 := by norm_num
-theorem rec_096_coprime : Nat.Coprime 8107 5242880 := by decide
+theorem rec_097_add : 8107 + 5242880 = 5250987 := by norm_num
+theorem rec_097_coprime : Nat.Coprime 8107 5242880 := by decide
 
 /-- a=36864, b=48828125, c=48864989, rad(abc)=872070, q=1.294324. -/
-theorem rec_097_add : 36864 + 48828125 = 48864989 := by norm_num
-theorem rec_097_coprime : Nat.Coprime 36864 48828125 := by decide
+theorem rec_098_add : 36864 + 48828125 = 48864989 := by norm_num
+theorem rec_098_coprime : Nat.Coprime 36864 48828125 := by decide
 
 /-- a=23040, b=1419857, c=1442897, rad(abc)=57630, q=1.293781. -/
-theorem rec_098_add : 23040 + 1419857 = 1442897 := by norm_num
-theorem rec_098_coprime : Nat.Coprime 23040 1419857 := by decide
-
-/-- a=10125, b=1075648, c=1085773, rad(abc)=46410, q=1.293388. -/
-theorem rec_099_add : 10125 + 1075648 = 1085773 := by norm_num
-theorem rec_099_coprime : Nat.Coprime 10125 1075648 := by decide
+theorem rec_099_add : 23040 + 1419857 = 1442897 := by norm_num
+theorem rec_099_coprime : Nat.Coprime 23040 1419857 := by decide

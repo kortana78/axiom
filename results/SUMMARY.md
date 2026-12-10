@@ -4,20 +4,20 @@
 
 proof alarm: OPEN — lean/Abc/Proof.lean is absent; abc remains OPEN
 
-updated 2026-12-10 04:10 UTC
+updated 2026-12-10 23:56 UTC
 
 ## Witness reductions
 
 | problem | status | modulus | open / relevant | families | last note | Lean |
 |---|---|---|---|---|---|---|
-| erdos_straus | open: reduction certified | 360360 | 1512 / 69126 | 93 | no progress: grammar enlarged | Lean accepted 93/93 lemmas |
+| erdos_straus | open: reduction certified | 360360 | 1512 / 69126 | 93 |  | Lean accepted 93/93 lemmas |
 | sierpinski_5n | open: reduction certified | 360360 | 163 / 69126 | 46 | no progress: grammar enlarged | Lean accepted 46/46 lemmas |
 
 ## ABC triple hunter (search only)
 
 | problem | status | c max | best q | records | last note | Lean |
 |---|---|---|---|---|---|---|
-| abc | search only: 200 verified triples; best q=1.629912; no proof of abc | 100,000,000 | 1.629912 | 200 | best 2 + 6436341 = 6436343 (rad 15042); c_smooth advanced to 14962115 | Lean accepted 200/200 lemmas |
+| abc | search only: 200 verified triples; best q=1.629912; no proof of abc | 100,000,000 | 1.629912 | 200 | best 2 + 6436341 = 6436343 (rad 15042); c_smooth advanced to 17188878 | Lean accepted 200/200 lemmas |
 
 ## S-unit certificates (finite completeness, not abc)
 

@@ -636,6 +636,20 @@
       "seconds": 2715.8,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use cubic and double\u2011variable atoms to capture higher residues"
+    },
+    "order=xyz|atoms=n,n2,n3|mult=1|T=450|D=270": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1906.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "purely linear powers of n to test simple scaling"
+    },
+    "order=xzy|atoms=n2,nvv,v|mult=1,2,3|T=120|D=80": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 807.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix n2 and nvv with moderate multipliers to target remaining residue classes"
     }
   },
   "families": {
@@ -985,7 +999,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,nvv,v|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1070,6 +1084,11 @@
       "hits": 0
     },
     "order=xyz|atoms=n3,nvv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2,n3|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
