@@ -33,7 +33,7 @@
   "cursors": {
     "c_smooth": {
       "next": 17188878,
-      "width": 2672115,
+      "width": 1870480,
       "exhausted": false
     },
     "legs_smooth": {
@@ -42,7 +42,7 @@
       "exhausted": true
     }
   },
-  "batch": 28,
+  "batch": 29,
   "history": [
     {
       "utc": "2026-11-26T15:51:10Z",
@@ -323,6 +323,16 @@
       "new_records": 1,
       "best_q": 1.6299116841270482,
       "note": "c_smooth advanced to 17188878"
+    },
+    {
+      "utc": "2026-12-11T16:12:40Z",
+      "shards_merged": 3,
+      "candidates": 96,
+      "rejected": 0,
+      "records": 200,
+      "new_records": 0,
+      "best_q": 1.6299116841270482,
+      "note": "c_smooth incomplete; width 2672115 -> 1870480"
     }
   ],
   "next_frontier": {
