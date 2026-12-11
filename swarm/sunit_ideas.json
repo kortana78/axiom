@@ -619,8 +619,43 @@
       "q": 3,
       "rationale": "Baker-type linear forms in logarithms provide explicit bounds for larger S, guiding exhaustive search.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "bound": 1000000,
+        "modulus_step": 30
+      },
+      "priority": 2,
+      "q": null,
+      "rationale": "Mod\u2011q sieving can eliminate many exponent combinations before lattice work.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 0.1,
+        "height_limit": 600
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Banding narrows admissible height region, making LLL enumeration tractable.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-10T03:22:58Z"
+  "updated_utc": "2026-12-11T15:27:08Z"
 }
