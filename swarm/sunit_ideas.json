@@ -654,8 +654,43 @@
       "q": null,
       "rationale": "Banding narrows admissible height region, making LLL enumeration tractable.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "sieving",
+      "parameters": {
+        "bound": 1000000,
+        "moduli_limit": 500
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A combinatorial sieve on exponent vectors discards impossible combos before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 5,
+        "height_cutoff": 600
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "Banding groups candidate solutions by height, allowing parallel processing and early elimination for larger S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-11T15:27:08Z"
+  "updated_utc": "2026-12-12T09:47:16Z"
 }

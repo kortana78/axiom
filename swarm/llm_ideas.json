@@ -1784,8 +1784,71 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 150,
+      "T": 250,
+      "atoms": [
+        "n3",
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "include higher power n3 and mixed n2v to capture more residue classes",
+      "order": [
+        "x",
+        "y",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 180,
+      "T": 300,
+      "atoms": [
+        "n",
+        "n2",
+        "nvv"
+      ],
+      "mult": [
+        1,
+        3
+      ],
+      "note": "use nvv to exploit scaling symmetry and broaden coverage",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 120,
+      "T": 200,
+      "atoms": [
+        "nv",
+        "vv"
+      ],
+      "mult": [
+        2,
+        4
+      ],
+      "note": "focus on double multiples to reduce search space while retaining diversity",
+      "order": [
+        "z",
+        "x",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-11T15:26:57Z"
+  "updated_utc": "2026-12-12T09:47:04Z"
 }
