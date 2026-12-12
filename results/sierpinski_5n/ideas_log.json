@@ -713,6 +713,27 @@
       "seconds": 588.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "simple linear and quadratic atoms with modest multipliers for baseline testing"
+    },
+    "order=xyz|atoms=n2v,nvv|mult=1,2|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine quadratic n2v and cubic-like nvv terms to broaden search space"
+    },
+    "order=yzx|atoms=n,n3,v|mult=1,4|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2090.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "include the n3 atom to capture possible cubic contributions"
+    },
+    "order=zxy|atoms=n2,nv,vv|mult=2,3,5|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 622.8,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mixed linear, quadratic and double\u2011variable atoms with varied multipliers"
     }
   },
   "families": {
@@ -1182,6 +1203,21 @@
       "hits": 0
     },
     "order=zxy|atoms=n2v,n3,nv|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n2v,nvv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n3,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2,nv,vv|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
