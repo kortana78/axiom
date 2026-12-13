@@ -706,6 +706,20 @@
       "seconds": 870.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "mixed linear, quadratic and double\u2011variable atoms with varied multipliers"
+    },
+    "order=zxy|atoms=n2,nv,v|mult=1,2,3|T=80|D=48": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1889.8,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "explore mixed n2 and nv contributions with three multipliers"
+    },
+    "order=yzx|atoms=n2v,n3,vv|mult=2,5|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 815.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use higher power n3 and double\u2011valued n2v with a larger multiplier"
     }
   },
   "families": {
@@ -1180,6 +1194,16 @@
       "hits": 0
     },
     "order=zxy|atoms=n2,nv,vv|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2,nv,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n2v,n3,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
