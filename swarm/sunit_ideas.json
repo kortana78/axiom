@@ -689,8 +689,25 @@
       "q": null,
       "rationale": "Banding groups candidate solutions by height, allowing parallel processing and early elimination for larger S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "max_residue_checks": 10000,
+        "modulus": 2310
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A combined sieve over small modulus reduces the search space before applying lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-12T09:47:16Z"
+  "updated_utc": "2026-12-13T04:43:37Z"
 }
