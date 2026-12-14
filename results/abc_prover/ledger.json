@@ -247,20 +247,66 @@
       "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
       "status": "REJECTED",
       "target_like": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_at": "2026-12-14T21:45:01Z",
+      "id": "sha256:981e3d7c5b6a7dc2",
+      "lean": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n := by\n  simpa [Abc.rad] using Nat.prod_primeFactors_dvd n",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_dvd",
+      "output_tail": "",
+      "rationale": "Shows the radical divides the original number using the existing lemma `Nat.prod_primeFactors_dvd`.",
+      "reason": "Lean accepted the lemma with only allowed axioms",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.8,
+      "signature": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n",
+      "status": "CHECKED",
+      "target_like": false
+    },
+    {
+      "axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "checked_at": "2026-12-14T21:45:04Z",
+      "id": "sha256:06e20a1e5056ab7a",
+      "lean": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n := by\n  have hpos : \u2200 p \u2208 n.primeFactors, (0 : \u2115) < p := by\n    intro p hp\n    have hpprime := Nat.prime_of_mem_primeFactors hp\n    exact hpprime.pos\n  have : 0 < (n.primeFactors.prod id) := by\n    apply Finset.prod_pos\n    intro p hp\n    exact hpos p hp\n  simpa [Abc.rad] using this",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_pos",
+      "output_tail": "",
+      "rationale": "Establishes positivity of the radical for positive n by showing each prime factor is positive and using `Finset.prod_pos`.",
+      "reason": "Lean accepted the lemma with only allowed axioms",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.8,
+      "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
+      "status": "CHECKED",
+      "target_like": false
     }
   ],
   "comment": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "stats": {
-    "checked": 5,
+    "checked": 7,
     "rejected": 7,
     "routes": {
       "definitions": {
-        "checked": 5,
+        "checked": 7,
         "rejected": 7
       }
     },
     "target_attempts": 0,
-    "total": 12
+    "total": 14
   },
-  "updated_utc": "2026-12-07T16:25:27Z"
+  "updated_utc": "2026-12-14T21:45:04Z"
 }

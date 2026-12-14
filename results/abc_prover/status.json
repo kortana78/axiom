@@ -1,6 +1,6 @@
 {
   "abc": "OPEN",
-  "checked_lemmas": 5,
+  "checked_lemmas": 7,
   "note": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "open_gaps": [
     "abc_statement",
@@ -10,11 +10,11 @@
   "rejected_lemmas": 7,
   "routes": {
     "definitions": {
-      "checked": 5,
+      "checked": 7,
       "rejected": 7
     }
   },
   "target_attempts": 0,
-  "updated_utc": "2026-12-07T16:25:27Z",
+  "updated_utc": "2026-12-14T21:45:04Z",
   "verdict": "NO_PROOF"
 }
