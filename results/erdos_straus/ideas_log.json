@@ -720,6 +720,20 @@
       "seconds": 815.6,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use higher power n3 and double\u2011valued n2v with a larger multiplier"
+    },
+    "order=xzy|atoms=n,n2v,nvv|mult=1,4|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1833.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine basic n with nested n2v and nvv structures"
+    },
+    "order=xyz|atoms=n,n2,v|mult=1,2|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 871.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine linear n, quadratic n2 and a single variable term"
     }
   },
   "families": {
@@ -959,7 +973,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n,n2v,nvv|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1119,7 +1133,7 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2,v|mult=2": {
-      "tries": 2,
+      "tries": 3,
       "reward": 0.0,
       "hits": 0
     },
