@@ -706,8 +706,46 @@
       "q": null,
       "rationale": "A combined sieve over small modulus reduces the search space before applying lattice reduction.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iter": 200,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "p\u2011adic logarithms give linear relations among exponents, reducing search space for the added prime 7.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "batch_size": 5000,
+        "moduli": [
+          13,
+          17,
+          19
+        ]
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Combine congruence sieving with existing lattice blocks to prune impossible exponent vectors for the new prime 11.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-13T04:43:37Z"
+  "updated_utc": "2026-12-14T14:34:37Z"
 }
