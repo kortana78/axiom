@@ -734,6 +734,27 @@
       "seconds": 871.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "combine linear n, quadratic n2 and a single variable term"
+    },
+    "order=zyx|atoms=n3,nv,v|mult=2,3,5|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1839.5,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use cubic n3 together with mixed n\u00b7v and pure variable terms"
+    },
+    "order=yxz|atoms=n2v,v,vv|mult=1,4|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix quadratic n\u00b7v\u00b2 with double\u2011square vv and a simple variable"
+    },
+    "order=xyz|atoms=n,n2v,n3|mult=1,2,3|T=80|D=48": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 868.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "increase depth to capture more residue classes"
     }
   },
   "families": {
@@ -1218,6 +1239,21 @@
       "hits": 0
     },
     "order=yzx|atoms=n2v,n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n3,nv,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n2v,v,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2v,n3|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
