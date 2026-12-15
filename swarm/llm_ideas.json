@@ -1976,8 +1976,90 @@
       ],
       "source": "llm:openai/gpt-oss-120b",
       "tie": false
+    },
+    {
+      "D": 60,
+      "T": 100,
+      "atoms": [
+        "n2",
+        "v"
+      ],
+      "mult": [
+        2,
+        3
+      ],
+      "note": "test mixed n2 and v with moderate multipliers",
+      "order": [
+        "y",
+        "x",
+        "z"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 48,
+      "T": 80,
+      "atoms": [
+        "n3",
+        "nv"
+      ],
+      "mult": [
+        1,
+        5
+      ],
+      "note": "focus on n3 and nv combination, low T/D for quick scan",
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 72,
+      "T": 120,
+      "atoms": [
+        "n2v",
+        "vv"
+      ],
+      "mult": [
+        3,
+        4
+      ],
+      "note": "explore higher multipliers on n2v and vv",
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "D": 84,
+      "T": 140,
+      "atoms": [
+        "n",
+        "n2v",
+        "v"
+      ],
+      "mult": [
+        1,
+        2,
+        3
+      ],
+      "note": "combined simple atoms with incremental multipliers",
+      "order": [
+        "y",
+        "z",
+        "x"
+      ],
+      "source": "llm:openai/gpt-oss-120b",
+      "tie": false
     }
   ],
   "kind": "witness",
-  "updated_utc": "2026-12-14T14:34:25Z"
+  "updated_utc": "2026-12-15T14:12:28Z"
 }
