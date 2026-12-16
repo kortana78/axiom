@@ -744,8 +744,58 @@
       "q": null,
       "rationale": "Combine congruence sieving with existing lattice blocks to prune impossible exponent vectors for the new prime 11.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iter": 2000,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "p-adic logarithms give linear forms in logs for larger S, reducing the search space before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 12,
+        "max_exponent": 500
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Banding groups exponent vectors by size, allowing parallel sieving of feasible regions and pruning impossible combinations.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 0.9
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "A sharper height bound cuts off high\u2011height candidates early, making subsequent lattice or sieving steps faster.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-14T14:34:37Z"
+  "updated_utc": "2026-12-16T08:43:48Z"
 }
