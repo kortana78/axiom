@@ -769,6 +769,20 @@
       "seconds": 911.3,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use larger multipliers to target harder residue classes"
+    },
+    "order=xzy|atoms=n2,nv,v|mult=2,3|T=110|D=66": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1838.5,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine n2 with nv and v under order xzy"
+    },
+    "order=yxz|atoms=n2v,n3,vv|mult=1,4|T=130|D=78": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 867.8,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use n3, n2v and vv with multipliers 1 and 4 in order yxz"
     }
   },
   "families": {
@@ -1053,7 +1067,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,nv,v|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1273,6 +1287,11 @@
       "hits": 0
     },
     "order=zyx|atoms=n2,nvv,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n2v,n3,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
