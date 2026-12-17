@@ -783,6 +783,20 @@
       "seconds": 867.8,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use n3, n2v and vv with multipliers 1 and 4 in order yxz"
+    },
+    "order=zxy|atoms=n,nvv,v|mult=3|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1702.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "single multiplier focusing on nvv term in order zxy"
+    },
+    "order=xyz|atoms=n,n2v,v|mult=1,2,3|T=140|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1008.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "basic ordering with mixed n\u2011type and v\u2011type atoms"
     }
   },
   "families": {
@@ -1292,6 +1306,16 @@
       "hits": 0
     },
     "order=yxz|atoms=n2v,n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n,nvv,v|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2v,v|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0

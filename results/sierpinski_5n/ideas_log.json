@@ -825,6 +825,20 @@
       "seconds": 571.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "basic ordering with mixed n\u2011type and v\u2011type atoms"
+    },
+    "order=yzx|atoms=n3,nv,nvv|mult=2,3|T=160|D=100": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2331.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use higher n\u2011powers together with mixed nv atoms"
+    },
+    "order=zxy|atoms=n2,nvv,vv|mult=1,4|T=180|D=110": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 372.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "focus on vv\u2011type atoms and a single n2 factor"
     }
   },
   "families": {
@@ -1354,6 +1368,16 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2v,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n3,nv,nvv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2,nvv,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
