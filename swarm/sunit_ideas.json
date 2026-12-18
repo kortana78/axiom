@@ -794,8 +794,43 @@
       "q": null,
       "rationale": "A sharper height bound cuts off high\u2011height candidates early, making subsequent lattice or sieving steps faster.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "moduli_limit": 1000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A congruence sieve across small moduli can prune exponent tuples before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 1.5
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "Applying sharper explicit height bounds reduces the search space for larger S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-16T08:43:48Z"
+  "updated_utc": "2026-12-18T05:39:09Z"
 }
