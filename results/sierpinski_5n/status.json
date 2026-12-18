@@ -2,17 +2,16 @@
   "problem": "sierpinski_5n",
   "statement": "forall n >= 2: exists x >= 1: exists y >= 1: exists z >= 1: 5/n = 1/x + 1/y + 1/z",
   "status": "open: reduction certified",
-  "modulus": 720720,
+  "modulus": 12252240,
   "mode": "prime_reduction",
-  "relevant_classes": 138246,
-  "open_classes": 326,
+  "relevant_classes": 2211847,
+  "open_classes": 5216,
   "open_sample": [
     1,
     5041,
     6301,
     7561,
     8821,
-    10081,
     12601,
     13861,
     16381,
@@ -52,7 +51,6 @@
     90721,
     91981,
     93241,
-    95761,
     97021,
     103321,
     104581,
@@ -66,11 +64,13 @@
     123481,
     124741,
     127261,
-    131041
+    131041,
+    134821,
+    137341
   ],
   "families_verified": 46,
-  "reduction_kernel_check": "reduced to primes in 326 classes mod 720720 by scaling symmetry",
-  "reduction_statement": "target holds for all n >= 2 if it holds for every prime in the open classes mod 720720",
+  "reduction_kernel_check": "reduced to primes in 5216 classes mod 12252240 by scaling symmetry",
+  "reduction_statement": "target holds for all n >= 2 if it holds for every prime in the open classes mod 12252240",
   "next_frontier": {
     "modulus": 12252240,
     "T": 40,
@@ -550,6 +550,17 @@
       "shards_merged": 3,
       "rejected_families": 0,
       "note": "grammar ceiling reached: modulus refined 720720 -> 12252240"
+    },
+    {
+      "utc": "2026-12-18T06:25:16Z",
+      "modulus": 12252240,
+      "open": 5216,
+      "relevant": 2211847,
+      "T": 40,
+      "D": 24,
+      "shards_merged": 3,
+      "rejected_families": 0,
+      "note": ""
     }
   ]
 }

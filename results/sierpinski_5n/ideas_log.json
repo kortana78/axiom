@@ -853,6 +853,20 @@
       "seconds": 365.3,
       "source": "llm:openai/gpt-oss-120b",
       "note": "apply larger multiplier to vv to probe deeper configurations"
+    },
+    "order=zyx|atoms=n,n2,nvv|mult=3|T=220|D=132": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2634.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "single multiplier focusing on pure n\u2011type atoms for a streamlined search"
+    },
+    "order=xyz|atoms=n,n2v,v|mult=1,2,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 79.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "include n2v to capture mixed linear terms"
     }
   },
   "families": {
@@ -1382,7 +1396,7 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2v,v|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1392,6 +1406,11 @@
       "hits": 0
     },
     "order=zxy|atoms=n2,nvv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n,n2,nvv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0

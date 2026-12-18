@@ -811,6 +811,20 @@
       "seconds": 807.7,
       "source": "llm:openai/gpt-oss-120b",
       "note": "focus on vv\u2011type atoms and a single n2 factor"
+    },
+    "order=xzy|atoms=n2,nv,v|mult=2,3|T=250|D=150": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1850.7,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "mix n2 with v and nv using moderate multipliers to diversify search"
+    },
+    "order=yxz|atoms=n2v,n3,vv|mult=1,5|T=300|D=180": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 864.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "apply larger multiplier to vv to probe deeper configurations"
     }
   },
   "families": {
@@ -1095,7 +1109,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n2,nv,v|mult=2": {
-      "tries": 2,
+      "tries": 3,
       "reward": 0.0,
       "hits": 0
     },
@@ -1320,7 +1334,7 @@
       "hits": 0
     },
     "order=yxz|atoms=n2v,n3,vv|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },

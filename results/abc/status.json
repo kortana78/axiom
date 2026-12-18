@@ -42,7 +42,7 @@
       "exhausted": true
     }
   },
-  "batch": 38,
+  "batch": 39,
   "history": [
     {
       "utc": "2026-11-26T15:51:10Z",
@@ -423,6 +423,16 @@
       "new_records": 0,
       "best_q": 1.6299116841270482,
       "note": "c_smooth exhausted"
+    },
+    {
+      "utc": "2026-12-18T06:25:25Z",
+      "shards_merged": 3,
+      "candidates": 83,
+      "rejected": 0,
+      "records": 200,
+      "new_records": 0,
+      "best_q": 1.6299116841270482,
+      "note": ""
     }
   ],
   "next_frontier": {
