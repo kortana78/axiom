@@ -839,6 +839,27 @@
       "seconds": 853.5,
       "source": "llm:openai/gpt-oss-120b",
       "note": "include n2v to capture mixed linear terms"
+    },
+    "order=yzx|atoms=n3,nv|mult=2,1|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1772.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "larger multiplier on first variable may reach harder residues"
+    },
+    "order=zxy|atoms=n2,vv|mult=1|T=80|D=48|tie": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 322.7,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "single multiplier with symmetric atom set to test balance"
+    },
+    "order=yxz|atoms=n2,v|mult=2,3|T=120|D=70": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 605.2,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use quadratic term for y and simple v for x to explore mixed linear\u2011quadratic patterns"
     }
   },
   "families": {
@@ -1373,6 +1394,21 @@
       "hits": 0
     },
     "order=zyx|atoms=n,n2,nvv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n3,nv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n2,vv|mult=1|tie": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yxz|atoms=n2,v|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
