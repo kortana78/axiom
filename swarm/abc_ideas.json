@@ -96,8 +96,32 @@
       "smooth_bound": 31,
       "source": "llm:openai/gpt-oss-120b",
       "window": 3000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.25,
+      "note": "Extend smooth bound to the next prime (29) with a modestly larger window to capture triples where c has a small prime factor just above 23.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 300000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.3,
+      "note": "Increase smooth bound to 31 and widen the legs window to explore higher\u2011c triples while keeping a stricter quality threshold.",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 400000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.2,
+      "note": "Target powers of two (2^5) as the smooth bound, using a tighter window to test whether very smooth c values yield higher q.",
+      "smooth_bound": 32,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 200000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-18T05:39:05Z"
+  "updated_utc": "2026-12-19T05:29:41Z"
 }

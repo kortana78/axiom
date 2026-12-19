@@ -829,8 +829,40 @@
       "q": null,
       "rationale": "Applying sharper explicit height bounds reduces the search space for larger S.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "mod_q",
+      "parameters": {
+        "mod_power": 4,
+        "residue_range": 10
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "Refine congruence classes modulo higher powers of 2 to cut lattice size before LLL.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 0.5,
+        "height_limit": 600
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Apply banding around the current height bound to focus search on promising regions and reduce vector enumeration.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-18T05:39:09Z"
+  "updated_utc": "2026-12-19T05:29:48Z"
 }
