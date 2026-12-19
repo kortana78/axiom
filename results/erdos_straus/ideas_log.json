@@ -860,6 +860,20 @@
       "seconds": 605.2,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use quadratic term for y and simple v for x to explore mixed linear\u2011quadratic patterns"
+    },
+    "order=zyx|atoms=n,n2v,vv|mult=1,2,1|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1852.5,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine pure n with n2v and vv to capture higher\u2011order interactions"
+    },
+    "order=xzy|atoms=n3,nv|mult=1,3|T=100|D=60": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 849.6,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "introduce cubic term n3 and mixed nv to broaden the search space"
     }
   },
   "families": {
@@ -1064,7 +1078,7 @@
       "hits": 0
     },
     "order=zyx|atoms=n,n2v,vv|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1409,6 +1423,11 @@
       "hits": 0
     },
     "order=yxz|atoms=n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n3,nv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0

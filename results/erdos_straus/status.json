@@ -583,6 +583,17 @@
       "shards_merged": 4,
       "rejected_families": 0,
       "note": ""
+    },
+    {
+      "utc": "2026-12-19T06:15:15Z",
+      "modulus": 360360,
+      "open": 1512,
+      "relevant": 69126,
+      "T": 454,
+      "D": 271,
+      "shards_merged": 4,
+      "rejected_families": 0,
+      "note": ""
     }
   ]
 }
