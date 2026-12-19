@@ -916,6 +916,27 @@
       "seconds": 2703.1,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use nvv to exploit scaling symmetry and broaden coverage"
+    },
+    "order=zxy|atoms=nv,vv|mult=2,4|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "focus on double multiples to reduce search space while retaining diversity"
+    },
+    "order=xyz|atoms=n2,v|mult=1,3|T=200|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2584.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "increase depth for mixed linear and quadratic terms"
+    },
+    "order=yzx|atoms=n,n2v,vv|mult=2,4,6|T=250|D=150": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 149.3,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "include higher multiplicities to capture more divisibility patterns"
     }
   },
   "families": {
@@ -1490,6 +1511,21 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n2,nvv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=nv,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n2v,vv|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
