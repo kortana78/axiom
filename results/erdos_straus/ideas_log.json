@@ -909,6 +909,20 @@
       "seconds": 830.9,
       "source": "llm:openai/gpt-oss-120b",
       "note": "include higher multiplicities to capture more divisibility patterns"
+    },
+    "order=zxy|atoms=n3,nv,v|mult=1,2,5|T=180|D=108": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1886.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "test cubic and mixed atom interactions"
+    },
+    "order=xyz|atoms=n,n2,v|mult=1,3|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 820.9,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use a larger multiplier for n2 to explore deeper residue classes"
     }
   },
   "families": {
@@ -1308,7 +1322,7 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2,v|mult=2": {
-      "tries": 3,
+      "tries": 4,
       "reward": 0.0,
       "hits": 0
     },
@@ -1488,6 +1502,11 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n2v,vv|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n3,nv,v|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
