@@ -4,7 +4,7 @@
 
 proof alarm: OPEN — lean/Abc/Proof.lean is absent; abc remains OPEN
 
-updated 2026-12-20 06:10 UTC
+updated 2026-12-20 13:26 UTC
 
 ## Witness reductions
 
