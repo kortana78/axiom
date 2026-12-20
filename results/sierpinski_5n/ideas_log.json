@@ -972,6 +972,27 @@
       "seconds": 177.5,
       "source": "llm:openai/gpt-oss-120b",
       "note": "test mixed n2 and v with moderate multipliers"
+    },
+    "order=zyx|atoms=n3,nv|mult=1,5|T=80|D=48": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2188.4,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "focus on n3 and nv combination, low T/D for quick scan"
+    },
+    "order=xzy|atoms=n2v,vv|mult=3,4|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "explore higher multipliers on n2v and vv"
+    },
+    "order=yzx|atoms=n,n2v,v|mult=1,2,3|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 526.0,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combined simple atoms with incremental multipliers"
     }
   },
   "families": {
@@ -1576,6 +1597,21 @@
       "hits": 0
     },
     "order=zxy|atoms=nv,nvv,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zyx|atoms=n3,nv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2v,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n,n2v,v|mult=3": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
