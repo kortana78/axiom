@@ -144,8 +144,32 @@
       "smooth_bound": 23,
       "source": "llm:openai/gpt-oss-120b",
       "window": 1000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.1,
+      "note": "Extend smooth bound modestly and enlarge the c-window to capture triples with slightly larger radicals that may improve q.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 1000000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.2,
+      "note": "Increase smooth bound for both legs and c, keeping a wide window to explore higher\u2011c regions where previous legs_smooth runs exhausted.",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 500000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.15,
+      "note": "Refine the search around the last exhausted c range (\u224845\u202fmillion\u201155\u202fmillion) with a tighter quality threshold to target missed high\u2011q triples.",
+      "smooth_bound": 23,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 300000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-20T05:21:50Z"
+  "updated_utc": "2026-12-21T05:56:16Z"
 }
