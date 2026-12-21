@@ -293,20 +293,39 @@
       "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
       "status": "CHECKED",
       "target_like": false
+    },
+    {
+      "axioms": [],
+      "checked_at": "2026-12-21T12:25:18Z",
+      "id": "sha256:0e2cb94db15207fb",
+      "lean": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n := by\n  have hdiv : Abc.rad n \u2223 n := rad_dvd n\n  rcases hdiv with \u27e8k, hk\u27e9\n  have : 0 < Abc.rad n * k := by\n    simpa [hk] using h\n  exact Nat.pos_of_mul_pos_left this",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_pos",
+      "output_tail": "/tmp/axiom_abc_prover_bozhl249/Abc/Attempt.lean:9:31: error(lean.unknownIdentifier): Unknown identifier `rad_dvd`\n/tmp/axiom_abc_prover_bozhl249/Abc/Attempt.lean:12:4: error: Tactic `simp` failed with a nested error:\nmaximum recursion depth has been reached\nuse `set_option maxRecDepth <num>` to increase limit\nuse `set_option diagnostics true` to get diagnostic information\n/tmp/axiom_abc_prover_bozhl249/Abc/Attempt.lean:13:32: error: Application type mismatch: The argument\n  this\nhas type\n  0 < Abc.rad n * k\nbut is expected to have type\n  0 < ?m.33 * Abc.rad n\nin the application\n  Nat.pos_of_mul_pos_left this\n'AbcProver.rad_pos' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+      "rationale": "Derives positivity of the radical from its divisibility of a positive integer.",
+      "reason": "Lean rejected the lemma: /tmp/axiom_abc_prover_bozhl249/Abc/Attempt.lean:12:4: error: Tactic `simp` failed with a nested error:",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.2,
+      "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
+      "status": "REJECTED",
+      "target_like": false
     }
   ],
   "comment": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "stats": {
     "checked": 7,
-    "rejected": 7,
+    "rejected": 8,
     "routes": {
       "definitions": {
         "checked": 7,
-        "rejected": 7
+        "rejected": 8
       }
     },
     "target_attempts": 0,
-    "total": 14
+    "total": 15
   },
-  "updated_utc": "2026-12-14T21:45:04Z"
+  "updated_utc": "2026-12-21T12:25:18Z"
 }
