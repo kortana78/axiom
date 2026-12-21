@@ -965,6 +965,20 @@
       "seconds": 1018.3,
       "source": "llm:openai/gpt-oss-120b",
       "note": "combined simple atoms with incremental multipliers"
+    },
+    "order=xyz|atoms=n,n2,v|mult=1,3,5|T=150|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2650.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "use n and its square together with a pure variable to broaden denominator possibilities"
+    },
+    "order=yzx|atoms=n3,nv,vv|mult=2,4|T=120|D=72": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 59.8,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "incorporate cubic n3 and mixed nv/vv patterns to target higher residue classes"
     }
   },
   "families": {
@@ -1294,7 +1308,7 @@
       "hits": 0
     },
     "order=xyz|atoms=n,n2,v|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1574,6 +1588,11 @@
       "hits": 0
     },
     "order=yzx|atoms=n,n2v,v|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n3,nv,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
