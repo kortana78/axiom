@@ -1021,6 +1021,27 @@
       "seconds": 130.7,
       "source": "llm:openai/gpt-oss-120b",
       "note": "use n2 for the first variable, v for the second, with moderate multipliers"
+    },
+    "order=yzx|atoms=n3,vv|mult=1,2|T=140|D=84": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2615.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "exploit higher powers on y and a double\u2011vv term on z"
+    },
+    "order=xzy|atoms=n2v,nvv|mult=1,3|T=160|D=96": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 0.1,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "combine mixed n2v and nvv atoms with a larger multiplier on the third variable"
+    },
+    "order=zyx|atoms=n,n2v,v|mult=1,2,4|T=180|D=108": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 119.7,
+      "source": "llm:openai/gpt-oss-120b",
+      "note": "full three\u2011atom pattern with escalating multipliers"
     }
   },
   "families": {
@@ -1480,7 +1501,7 @@
       "hits": 0
     },
     "order=zyx|atoms=n,n2v,v|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1655,6 +1676,16 @@
       "hits": 0
     },
     "order=zxy|atoms=n2,v|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=yzx|atoms=n3,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n2v,nvv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
