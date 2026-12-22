@@ -1042,6 +1042,20 @@
       "seconds": 119.7,
       "source": "llm:openai/gpt-oss-120b",
       "note": "full three\u2011atom pattern with escalating multipliers"
+    },
+    "order=xyz|atoms=n,n2,n3,nv,nvv,v,vv|mult=1|T=60|D=36": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2349.8,
+      "source": "mutated",
+      "note": "mutation of order=xyz|atoms=n,n2,n3,nv,nvv,v,vv|mult=1|T=40|D=24"
+    },
+    "order=zxy|atoms=n,n2,n3,nv,v,vv|mult=1|T=40|D=24": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 353.3,
+      "source": "generated",
+      "note": "enumerated"
     }
   },
   "families": {
@@ -1066,7 +1080,7 @@
       "hits": 11
     },
     "order=xyz|atoms=n,n2,n3,nv,nvv,v,vv|mult=1": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.8333333333333334,
       "hits": 10
     },
@@ -1686,6 +1700,11 @@
       "hits": 0
     },
     "order=xzy|atoms=n2v,nvv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=zxy|atoms=n,n2,n3,nv,v,vv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
