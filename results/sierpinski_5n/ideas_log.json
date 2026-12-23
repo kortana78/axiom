@@ -1056,6 +1056,20 @@
       "seconds": 353.3,
       "source": "generated",
       "note": "enumerated"
+    },
+    "order=zyx|atoms=n,n2,n3,nv,v,vv|mult=1|T=40|D=24": {
+      "hits": 1,
+      "tested": 12,
+      "seconds": 2071.2,
+      "source": "generated",
+      "note": "enumerated"
+    },
+    "order=yzx|atoms=n,n2,n2v,nv,nvv,v,vv|mult=1|T=40|D=24": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 629.6,
+      "source": "generated",
+      "note": "enumerated"
     }
   },
   "families": {
@@ -1708,6 +1722,16 @@
       "tries": 1,
       "reward": 0.0,
       "hits": 0
+    },
+    "order=zyx|atoms=n,n2,n3,nv,v,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.08333333333333333,
+      "hits": 1
+    },
+    "order=yzx|atoms=n,n2,n2v,nv,nvv,v,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
     }
   },
   "winners": [
@@ -1981,6 +2005,29 @@
       "D": 150,
       "note": "include cubic term to enlarge search space",
       "source": "llm:openai/gpt-oss-120b",
+      "tie": false
+    },
+    {
+      "order": [
+        "z",
+        "y",
+        "x"
+      ],
+      "atoms": [
+        "n",
+        "n2",
+        "v",
+        "nv",
+        "vv",
+        "n3"
+      ],
+      "mult": [
+        1
+      ],
+      "T": 40,
+      "D": 24,
+      "note": "enumerated",
+      "source": "generated",
       "tie": false
     }
   ]
