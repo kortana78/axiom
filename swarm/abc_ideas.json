@@ -192,8 +192,24 @@
       "smooth_bound": 19,
       "source": "llm:openai/gpt-oss-120b",
       "window": 800000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.25,
+      "note": "Extending the legs\u2011smooth window with a larger bound could uncover new record q",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 500000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.2,
+      "note": "Broaden the c\u2011smooth search range while keeping a modest bound to increase coverage",
+      "smooth_bound": 13,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 1000000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-22T00:50:44Z"
+  "updated_utc": "2026-12-23T06:18:28Z"
 }
