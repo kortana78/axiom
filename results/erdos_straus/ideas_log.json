@@ -1049,11 +1049,25 @@
       "seconds": 819.6,
       "source": "generated",
       "note": "enumerated"
+    },
+    "order=yzx|atoms=n,nv,v,vv|mult=1,2,3|T=120|D=90": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 1841.5,
+      "source": "mutated",
+      "note": "mutation of order=yzx|atoms=n,nv,v,vv|mult=1,2,3|T=80|D=60"
+    },
+    "order=yxz|atoms=n,n2,n2v,nv,v,vv|mult=1|T=40|D=24": {
+      "hits": 1,
+      "tested": 12,
+      "seconds": 859.3,
+      "source": "generated",
+      "note": "enumerated"
     }
   },
   "families": {
     "order=yzx|atoms=n,nv,v,vv|mult=3": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.9166666666666666,
       "hits": 11
     },
@@ -1711,6 +1725,11 @@
       "tries": 1,
       "reward": 0.08333333333333333,
       "hits": 1
+    },
+    "order=yxz|atoms=n,n2,n2v,nv,v,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.08333333333333333,
+      "hits": 1
     }
   },
   "winners": [
@@ -2043,6 +2062,29 @@
         "x",
         "z",
         "y"
+      ],
+      "atoms": [
+        "n",
+        "n2",
+        "v",
+        "nv",
+        "vv",
+        "n2v"
+      ],
+      "mult": [
+        1
+      ],
+      "T": 40,
+      "D": 24,
+      "note": "enumerated",
+      "source": "generated",
+      "tie": false
+    },
+    {
+      "order": [
+        "y",
+        "x",
+        "z"
       ],
       "atoms": [
         "n",
