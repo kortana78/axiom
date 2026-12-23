@@ -4,14 +4,14 @@
 
 proof alarm: OPEN — lean/Abc/Proof.lean is absent; abc remains OPEN
 
-updated 2026-12-23 14:51 UTC
+updated 2026-12-23 14:54 UTC
 
 ## Witness reductions
 
 | problem | status | modulus | open / relevant | families | last note | Lean |
 |---|---|---|---|---|---|---|
-| erdos_straus | open: reduction certified | 360360 | 1498 / 69126 | 107 | progress at current grammar | Lean accepted 102/102 lemmas |
-| sierpinski_5n | open: reduction certified | 12252240 | 5148 / 2211847 | 52 | progress at current grammar | Lean accepted 47/47 lemmas |
+| erdos_straus | open: reduction certified | 360360 | 1498 / 69126 | 107 | progress at current grammar | Lean accepted 107/107 lemmas |
+| sierpinski_5n | open: reduction certified | 12252240 | 5148 / 2211847 | 52 | progress at current grammar | Lean accepted 52/52 lemmas |
 
 ## ABC triple hunter (search only)
 
