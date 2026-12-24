@@ -501,3 +501,21 @@ theorem cls_360360_299881 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 12252240k + 3463741, k = m + 0. Witnesses: ['2945781605819915941478400*k**4 + 3331125665557157761413120*k**3 + 1412579030531829339763584*k**2 + 266226924514297828633552*k + 18815790250807516401000', '2450448*k + 692750', '3335941889280*k**2 + 1886161829552*k + 266611841976'] -/
+theorem cls_12252240_3463741 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 3463741)*x*y - (12252240*(m:ℤ) + 3463741)*x*z - (12252240*(m:ℤ) + 3463741)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2945781605819915941478400*(m:ℤ)^4 + 3331125665557157761413120*(m:ℤ)^3 + 1412579030531829339763584*(m:ℤ)^2 + 266226924514297828633552*(m:ℤ) + 18815790250807516401000), (2450448*(m:ℤ) + 692750), (3335941889280*(m:ℤ)^2 + 1886161829552*(m:ℤ) + 266611841976), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 12252240k + 8169841, k = m + 0. Witnesses: ['1766086882560*k**2 + 2355269860944*k + 785252437556', '2450448*k + 1633972', '15011738501760*k**2 + 20019793818024*k + 6674645719226'] -/
+theorem cls_12252240_8169841 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 8169841)*x*y - (12252240*(m:ℤ) + 8169841)*x*z - (12252240*(m:ℤ) + 8169841)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(1766086882560*(m:ℤ)^2 + 2355269860944*(m:ℤ) + 785252437556), (2450448*(m:ℤ) + 1633972), (15011738501760*(m:ℤ)^2 + 20019793818024*(m:ℤ) + 6674645719226), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
