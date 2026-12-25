@@ -224,8 +224,32 @@
       "smooth_bound": 23,
       "source": "llm:openai/gpt-oss-120b",
       "window": 1000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.1,
+      "note": "Extend smooth bound to 29 to capture triples with slightly larger prime factors; keep a wide window to resume search beyond current exhausted range.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 5000000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.15,
+      "note": "Increase smooth bound to 31 and enlarge window to explore higher\u2011c triples where both legs are 31\u2011smooth; lower min_quality to admit more candidates.",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 400000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.05,
+      "note": "Raise c_max by expanding the window to 8\u202fmillion, keeping smooth bound 23 but reducing min_quality to capture near\u2011misses that may improve best q.",
+      "smooth_bound": 23,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 8000000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-24T06:26:39Z"
+  "updated_utc": "2026-12-25T06:32:11Z"
 }
