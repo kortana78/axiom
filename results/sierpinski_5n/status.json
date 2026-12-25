@@ -770,6 +770,17 @@
       "shards_merged": 3,
       "rejected_families": 0,
       "note": "progress at current grammar"
+    },
+    {
+      "utc": "2026-12-25T19:38:07Z",
+      "modulus": 12252240,
+      "open": 5111,
+      "relevant": 2211847,
+      "T": 40,
+      "D": 24,
+      "shards_merged": 3,
+      "rejected_families": 0,
+      "note": ""
     }
   ]
 }

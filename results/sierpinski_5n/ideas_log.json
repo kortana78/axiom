@@ -1154,6 +1154,20 @@
       "seconds": 101.6,
       "source": "mutated",
       "note": "mutation of order=zyx|atoms=n,nv,v,vv|mult=1,2,3|T=80|D=60"
+    },
+    "order=xzy|atoms=n,n2,n2v,nv,v,vv|mult=1,4|T=40|D=24": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 2528.5,
+      "source": "mutated",
+      "note": "mutation of order=xzy|atoms=n,n2,n2v,nv,v,vv|mult=1|T=40|D=24"
+    },
+    "order=xyz|atoms=n,n2v,n3,nv,nvv|mult=1|T=120|D=120": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 172.7,
+      "source": "mutated",
+      "note": "mutation of order=xyz|atoms=n,n2v,nv,nvv|mult=1|T=120|D=120"
     }
   },
   "families": {
@@ -1213,7 +1227,7 @@
       "hits": 0
     },
     "order=xzy|atoms=n,n2,n2v,nv,v,vv|mult=2": {
-      "tries": 1,
+      "tries": 2,
       "reward": 0.0,
       "hits": 0
     },
@@ -1863,6 +1877,11 @@
       "hits": 1
     },
     "order=zxy|atoms=n,nv,v,vv|mult=3": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,n2v,n3,nv,nvv|mult=1": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
