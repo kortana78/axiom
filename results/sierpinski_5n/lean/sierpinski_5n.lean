@@ -519,3 +519,12 @@ theorem cls_12252240_8169841 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y �
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 12252240k + 10832221, k = m + 0. Witnesses: ['3532173765120*k**2 + 6245601249888*k + 2760873159596', '2450448*k + 2166446', '60046954007040*k**2 + 106175221248096*k + 46934843713132'] -/
+theorem cls_12252240_10832221 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 10832221)*x*y - (12252240*(m:ℤ) + 10832221)*x*z - (12252240*(m:ℤ) + 10832221)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(3532173765120*(m:ℤ)^2 + 6245601249888*(m:ℤ) + 2760873159596), (2450448*(m:ℤ) + 2166446), (60046954007040*(m:ℤ)^2 + 106175221248096*(m:ℤ) + 46934843713132), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
