@@ -248,8 +248,32 @@
       "smooth_bound": 23,
       "source": "llm:openai/gpt-oss-120b",
       "window": 8000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.3,
+      "note": "extend c_smooth range with next prime bound beyond recent failures",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 5000000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.2,
+      "note": "larger legs_smooth window using a smooth bound not yet tried",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 400000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.4,
+      "note": "higher smooth bound to capture rarer high\u2011q triples",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 4000000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-25T06:32:11Z"
+  "updated_utc": "2026-12-26T06:18:21Z"
 }
