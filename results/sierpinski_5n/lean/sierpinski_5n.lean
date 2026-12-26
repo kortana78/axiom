@@ -600,3 +600,21 @@ theorem cls_360360_234361 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 12252240k + 11046421, k = m + 0. Witnesses: ['3532173765120*k**2 + 6369103829088*k + 2871141560636', '60046954007040*k**2 + 108274765094496*k + 48809406530812', '2450448*k + 2209286'] -/
+theorem cls_12252240_11046421 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 11046421)*x*y - (12252240*(m:ℤ) + 11046421)*x*z - (12252240*(m:ℤ) + 11046421)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(3532173765120*(m:ℤ)^2 + 6369103829088*(m:ℤ) + 2871141560636), (60046954007040*(m:ℤ)^2 + 108274765094496*(m:ℤ) + 48809406530812), (2450448*(m:ℤ) + 2209286), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 360360k + 21421, k = m + 0. Witnesses: ['72072*k + 4290', '998917920*k**2 + 118838412*k + 3534465', '8657288640*k**2 + 1029932904*k + 30632030'] -/
+theorem cls_360360_21421 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(360360*(m:ℤ) + 21421)*x*y - (360360*(m:ℤ) + 21421)*x*z - (360360*(m:ℤ) + 21421)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(72072*(m:ℤ) + 4290), (998917920*(m:ℤ)^2 + 118838412*(m:ℤ) + 3534465), (8657288640*(m:ℤ)^2 + 1029932904*(m:ℤ) + 30632030), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
