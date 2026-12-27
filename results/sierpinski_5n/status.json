@@ -5,7 +5,7 @@
   "modulus": 12252240,
   "mode": "prime_reduction",
   "relevant_classes": 2211847,
-  "open_classes": 4978,
+  "open_classes": 4946,
   "open_sample": [
     1,
     5041,
@@ -27,7 +27,6 @@
     40321,
     41581,
     44101,
-    47881,
     49141,
     55441,
     57961,
@@ -66,16 +65,17 @@
     134821,
     137341,
     141121,
-    143641
+    143641,
+    144901
   ],
-  "families_verified": 68,
-  "reduction_kernel_check": "reduced to primes in 4978 classes mod 12252240 by scaling symmetry",
+  "families_verified": 69,
+  "reduction_kernel_check": "reduced to primes in 4946 classes mod 12252240 by scaling symmetry",
   "reduction_statement": "target holds for all n >= 2 if it holds for every prime in the open classes mod 12252240",
   "next_frontier": {
     "modulus": 12252240,
     "T": 40,
     "D": 24,
-    "open": 4978
+    "open": 4946
   },
   "history": [
     {
@@ -808,6 +808,17 @@
       "utc": "2026-12-26T22:52:49Z",
       "modulus": 12252240,
       "open": 4978,
+      "relevant": 2211847,
+      "T": 40,
+      "D": 24,
+      "shards_merged": 3,
+      "rejected_families": 0,
+      "note": "progress at current grammar"
+    },
+    {
+      "utc": "2026-12-27T06:50:15Z",
+      "modulus": 12252240,
+      "open": 4946,
       "relevant": 2211847,
       "T": 40,
       "D": 24,
