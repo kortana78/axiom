@@ -1,11 +1,11 @@
 {
   "file": "results/sierpinski_5n/lean/sierpinski_5n.lean",
-  "theorems": 68,
-  "accepted": 68,
+  "theorems": 69,
+  "accepted": 69,
   "failed": [],
   "returncode": 0,
   "sorry_present": false,
-  "seconds": 11.1,
+  "seconds": 8.8,
   "log_tail": "",
-  "summary": "Lean accepted 68/68 lemmas"
+  "summary": "Lean accepted 69/69 lemmas"
 }
