@@ -272,8 +272,24 @@
       "smooth_bound": 31,
       "source": "llm:openai/gpt-oss-120b",
       "window": 4000000
+    },
+    {
+      "family": "legs_smooth",
+      "min_quality": 1.4,
+      "note": "search longer legs with a,b smooth up to 31, larger window for higher\u2011quality candidates",
+      "smooth_bound": 31,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 200000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.25,
+      "note": "use 2\u2011power smooth bound (2^5) to capture triples where c is highly 2\u2011smooth",
+      "smooth_bound": 32,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 1000000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-26T06:18:21Z"
+  "updated_utc": "2026-12-27T06:04:20Z"
 }
