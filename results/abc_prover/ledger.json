@@ -312,20 +312,58 @@
       "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
       "status": "REJECTED",
       "target_like": false
+    },
+    {
+      "axioms": [],
+      "checked_at": "2026-12-28T13:45:19Z",
+      "id": "sha256:ba793e5a8d6f2e50",
+      "lean": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n := by\n  by_cases h0 : n = 0\n  \u00b7 subst h0\n    simp [Abc.rad]\n  \u00b7 have h' : (n.primeFactors).prod id \u2223 n := Nat.primeFactors_prod (by\n        exact h0)\n    simpa [Abc.rad] using h'",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_dvd",
+      "output_tail": "/tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:12:46: error: Type mismatch\n  Nat.primeFactors_prod ?m.29\nhas type\n  (\u220f p \u2208 ?m.28, p).primeFactors = ?m.28\nbut is expected to have type\n  n.primeFactors.prod id \u2223 n\n/tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:13:8: error: Type mismatch\n  h0\nhas type\n  \u00acn = 0\nbut is expected to have type\n  \u2200 p \u2208 ?m.28, Nat.Prime p\n'AbcProver.rad_dvd' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+      "rationale": "Shows the radical divides the original number, using the standard Nat.primeFactors_prod lemma.",
+      "reason": "Lean rejected the lemma: /tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:12:46: error: Type mismatch",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.4,
+      "signature": "theorem rad_dvd (n : \u2115) : Abc.rad n \u2223 n",
+      "status": "REJECTED",
+      "target_like": false
+    },
+    {
+      "axioms": [],
+      "checked_at": "2026-12-28T13:45:21Z",
+      "id": "sha256:66cbb7696ed955d0",
+      "lean": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n := by\n  have hdvd : Abc.rad n \u2223 n := rad_dvd n\n  exact Nat.pos_of_dvd_of_pos h hdvd",
+      "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+      "mathlib_version": "cf28751adfc7f48c0f7c6c0954a61c38cd957439",
+      "model": "openai/gpt-oss-120b",
+      "name": "rad_pos",
+      "output_tail": "/tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:9:31: error(lean.unknownIdentifier): Unknown identifier `rad_dvd`\n/tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:10:32: error: Application type mismatch: The argument\n  hdvd\nhas type\n  Abc.rad n \u2223 n\nbut is expected to have type\n  0 < ?m.15\nin the application\n  Nat.pos_of_dvd_of_pos ?m.16 hdvd\n'AbcProver.rad_pos' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]\n",
+      "rationale": "Derives positivity of the radical from its divisibility and positivity of n.",
+      "reason": "Lean rejected the lemma: /tmp/axiom_abc_prover_365rtyj7/Abc/Attempt.lean:10:32: error: Application type mismatch: The argument",
+      "round": 1,
+      "route": "definitions",
+      "seconds": 2.3,
+      "signature": "theorem rad_pos (n : \u2115) (h : 0 < n) : 0 < Abc.rad n",
+      "status": "REJECTED",
+      "target_like": false
     }
   ],
   "comment": "Lean-checked auxiliary lemmas only. CHECKED is not a proof of Abc.Statement. The abc alarm remains the only judge.",
   "stats": {
     "checked": 7,
-    "rejected": 8,
+    "rejected": 10,
     "routes": {
       "definitions": {
         "checked": 7,
-        "rejected": 8
+        "rejected": 10
       }
     },
     "target_attempts": 0,
-    "total": 15
+    "total": 17
   },
-  "updated_utc": "2026-12-21T12:25:18Z"
+  "updated_utc": "2026-12-28T13:45:21Z"
 }
