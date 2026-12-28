@@ -861,8 +861,59 @@
       "q": null,
       "rationale": "Apply banding around the current height bound to focus search on promising regions and reduce vector enumeration.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iterations": 500,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 2,
+      "rationale": "p-adic logarithms give linear forms in logs for larger S, reducing exponent search space.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "sieving",
+      "parameters": {
+        "modulus": 420,
+        "window_size": 10000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A combinatorial sieve on residues modulo the product of S quickly eliminates impossible exponent combinations.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 1.5,
+        "use_abc_estimate": true
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Sharper height bounds tighten the search region before applying lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-19T05:29:48Z"
+  "updated_utc": "2026-12-28T07:00:45Z"
 }
