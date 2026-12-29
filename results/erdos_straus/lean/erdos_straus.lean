@@ -1347,3 +1347,30 @@ theorem cls_360360_188281 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 360360k + 135601, k = m + 0. Witnesses: ['2497294800*k**2 + 1879533810*k + 353647408', '16232416200*k**2 + 12216969765*k + 2298708152', '90090*k + 33904'] -/
+theorem cls_360360_135601 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(360360*(m:ℤ) + 135601)*x*y - (360360*(m:ℤ) + 135601)*x*z - (360360*(m:ℤ) + 135601)*y*z + 4*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2497294800*(m:ℤ)^2 + 1879533810*(m:ℤ) + 353647408), (16232416200*(m:ℤ)^2 + 12216969765*(m:ℤ) + 2298708152), (90090*(m:ℤ) + 33904), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 360360k + 238561, k = m + 0. Witnesses: ['2497294800*k**2 + 3306559410*k + 1094517868', '16232416200*k**2 + 21492636165*k + 7114366142', '90090*k + 59644'] -/
+theorem cls_360360_238561 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(360360*(m:ℤ) + 238561)*x*y - (360360*(m:ℤ) + 238561)*x*z - (360360*(m:ℤ) + 238561)*y*z + 4*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2497294800*(m:ℤ)^2 + 3306559410*(m:ℤ) + 1094517868), (16232416200*(m:ℤ)^2 + 21492636165*(m:ℤ) + 7114366142), (90090*(m:ℤ) + 59644), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 360360k + 114601, k = m + 0. Witnesses: ['4994589600*k**2 + 3176836740*k + 505161208', '90090*k + 28652', '64929664800*k**2 + 41298877620*k + 6567095704'] -/
+theorem cls_360360_114601 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(360360*(m:ℤ) + 114601)*x*y - (360360*(m:ℤ) + 114601)*x*z - (360360*(m:ℤ) + 114601)*y*z + 4*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(4994589600*(m:ℤ)^2 + 3176836740*(m:ℤ) + 505161208), (90090*(m:ℤ) + 28652), (64929664800*(m:ℤ)^2 + 41298877620*(m:ℤ) + 6567095704), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
