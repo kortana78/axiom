@@ -288,8 +288,24 @@
       "smooth_bound": 32,
       "source": "llm:openai/gpt-oss-120b",
       "window": 1000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.15,
+      "note": "Raise smooth bound to 29 and expand the c\u2011smooth window to capture more candidate triples while allowing a slightly lower quality threshold.",
+      "smooth_bound": 29,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 500000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.1,
+      "note": "Increase the c\u2011smooth window size and lower the quality cut\u2011off to ensure no promising triples are missed in the already\u2011scanned region.",
+      "smooth_bound": 23,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 1000000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-27T06:04:20Z"
+  "updated_utc": "2026-12-29T07:27:43Z"
 }
