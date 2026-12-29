@@ -1338,3 +1338,12 @@ theorem cls_360360_313009 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 360360k + 188281, k = m + 0. Witnesses: ['2951348400*k**2 + 3084132870*k + 805722866', '7370387012308320000*k**4 + 15403977957520152000*k**3 + 12072765133128199500*k**2 + 4205310785616368610*k + 549314053405645866', '90090*k + 47073'] -/
+theorem cls_360360_188281 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(360360*(m:ℤ) + 188281)*x*y - (360360*(m:ℤ) + 188281)*x*z - (360360*(m:ℤ) + 188281)*y*z + 4*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2951348400*(m:ℤ)^2 + 3084132870*(m:ℤ) + 805722866), (7370387012308320000*(m:ℤ)^4 + 15403977957520152000*(m:ℤ)^3 + 12072765133128199500*(m:ℤ)^2 + 4205310785616368610*(m:ℤ) + 549314053405645866), (90090*(m:ℤ) + 47073), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
