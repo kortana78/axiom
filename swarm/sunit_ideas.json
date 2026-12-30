@@ -912,8 +912,41 @@
       "q": null,
       "rationale": "Sharper height bounds tighten the search region before applying lattice reduction.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "height_bound",
+      "parameters": {
+        "bound_factor": 1.2,
+        "use_Mahler_measure": true
+      },
+      "priority": 1,
+      "q": null,
+      "rationale": "Tightening the global height bound reduces the lattice size, making LLL enumeration faster for the known S.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        11
+      ],
+      "method": "sieving",
+      "parameters": {
+        "max_candidates": 50000,
+        "modulus": 1000
+      },
+      "priority": 3,
+      "q": 3,
+      "rationale": "A modular sieve modulo powers of 3 eliminates many impossible exponent tuples before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-28T07:00:45Z"
+  "updated_utc": "2026-12-30T06:53:13Z"
 }
