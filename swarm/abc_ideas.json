@@ -304,8 +304,16 @@
       "smooth_bound": 23,
       "source": "llm:openai/gpt-oss-120b",
       "window": 1000000
+    },
+    {
+      "family": "c_smooth",
+      "min_quality": 1.4,
+      "note": "Target a narrower 300k window with smooth bound 37 to capture rare high\u2011quality triples that were missed with lower bounds.",
+      "smooth_bound": 37,
+      "source": "llm:openai/gpt-oss-120b",
+      "window": 300000
     }
   ],
   "kind": "abc",
-  "updated_utc": "2026-12-29T07:27:43Z"
+  "updated_utc": "2026-12-31T06:55:00Z"
 }
