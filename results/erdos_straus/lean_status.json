@@ -1,11 +1,11 @@
 {
   "file": "results/erdos_straus/lean/erdos_straus.lean",
-  "theorems": 169,
-  "accepted": 169,
+  "theorems": 170,
+  "accepted": 170,
   "failed": [],
   "returncode": 0,
   "sorry_present": false,
-  "seconds": 20.0,
+  "seconds": 22.8,
   "log_tail": "",
-  "summary": "Lean accepted 169/169 lemmas"
+  "summary": "Lean accepted 170/170 lemmas"
 }
