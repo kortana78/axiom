@@ -1364,6 +1364,27 @@
       "seconds": 1617.0,
       "source": "generated",
       "note": "enumerated"
+    },
+    "order=xyz|atoms=n,nv,vv|mult=1|T=40|D=24": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 169.3,
+      "source": "mutated",
+      "note": "mutation of order=xyz|atoms=n,nv,v,vv|mult=1|T=40|D=24"
+    },
+    "order=xzy|atoms=n,n2,nv,v,vv|mult=1,2|T=60|D=36": {
+      "hits": 1,
+      "tested": 12,
+      "seconds": 1850.1,
+      "source": "mutated",
+      "note": "mutation of order=xzy|atoms=n,n2,nv,v,vv|mult=1,2|T=40|D=24"
+    },
+    "order=xzy|atoms=n,n2,n3,nv,v,vv|mult=1,2|T=40|D=24": {
+      "hits": 0,
+      "tested": 12,
+      "seconds": 685.6,
+      "source": "generated",
+      "note": "enumerated"
     }
   },
   "families": {
@@ -2138,9 +2159,9 @@
       "hits": 0
     },
     "order=xzy|atoms=n,n2,nv,v,vv|mult=2": {
-      "tries": 1,
-      "reward": 0.08333333333333333,
-      "hits": 1
+      "tries": 2,
+      "reward": 0.16666666666666666,
+      "hits": 2
     },
     "order=yxz|atoms=n,n2,n2v,n3,nv,v,vv|mult=1": {
       "tries": 1,
@@ -2233,6 +2254,16 @@
       "hits": 2
     },
     "order=xyz|atoms=n,n2,n3,nv,v,vv|mult=2": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xyz|atoms=n,nv,vv|mult=1": {
+      "tries": 1,
+      "reward": 0.0,
+      "hits": 0
+    },
+    "order=xzy|atoms=n,n2,n3,nv,v,vv|mult=2": {
       "tries": 1,
       "reward": 0.0,
       "hits": 0
@@ -3355,6 +3386,29 @@
       "T": 60,
       "D": 36,
       "note": "mutation of order=xyz|atoms=n,nv,v,vv|mult=1|T=40|D=24",
+      "source": "mutated",
+      "tie": false
+    },
+    {
+      "order": [
+        "x",
+        "z",
+        "y"
+      ],
+      "atoms": [
+        "n",
+        "n2",
+        "v",
+        "nv",
+        "vv"
+      ],
+      "mult": [
+        1,
+        2
+      ],
+      "T": 60,
+      "D": 36,
+      "note": "mutation of order=xzy|atoms=n,n2,nv,v,vv|mult=1,2|T=40|D=24",
       "source": "mutated",
       "tie": false
     }
