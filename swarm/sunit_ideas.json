@@ -945,8 +945,56 @@
       "q": 3,
       "rationale": "A modular sieve modulo powers of 3 eliminates many impossible exponent tuples before lattice reduction.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iter": 1000,
+        "precision": 40
+      },
+      "priority": 1,
+      "q": 5,
+      "rationale": "Use p-adic logarithms at 5 to tighten exponent bounds beyond the current lattice approach.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "sieving",
+      "parameters": {
+        "modulus": 30,
+        "window": 1000
+      },
+      "priority": 2,
+      "q": null,
+      "rationale": "Apply congruence sieving modulo 2\u00b73\u00b75 to discard impossible exponent triples early.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 50,
+        "max_bands": 10
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "Divide the exponent search space into bands and run LLL on each to reduce the total number of vectors tested.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2026-12-30T06:53:13Z"
+  "updated_utc": "2027-01-01T07:18:39Z"
 }
