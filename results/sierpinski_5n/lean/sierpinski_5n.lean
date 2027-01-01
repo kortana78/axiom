@@ -825,3 +825,30 @@ theorem cls_12252240_1236061 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y �
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
   · ring
+
+/-- class n = 12252240k + 1728721, k = m + 0. Witnesses: ['2450448*k + 345746', '3335941889280*k**2 + 941367098672*k + 66410930100', '2945781605819915941478400*k**4 + 1662536084638184395960320*k**3 + 351862417509566975915904*k**2 + 33097269487006512515728*k + 1167461903778405954900'] -/
+theorem cls_12252240_1728721 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 1728721)*x*y - (12252240*(m:ℤ) + 1728721)*x*z - (12252240*(m:ℤ) + 1728721)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2450448*(m:ℤ) + 345746), (3335941889280*(m:ℤ)^2 + 941367098672*(m:ℤ) + 66410930100), (2945781605819915941478400*(m:ℤ)^4 + 1662536084638184395960320*(m:ℤ)^3 + 351862417509566975915904*(m:ℤ)^2 + 33097269487006512515728*(m:ℤ) + 1167461903778405954900), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 12252240k + 10761661, k = m + 0. Witnesses: ['2450448*k + 2152336', '15011738501760*k**2 + 26370913953384*k + 11581355195048', '1766086882560*k**2 + 3102460465104*k + 1362512375888'] -/
+theorem cls_12252240_10761661 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 10761661)*x*y - (12252240*(m:ℤ) + 10761661)*x*z - (12252240*(m:ℤ) + 10761661)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(2450448*(m:ℤ) + 2152336), (15011738501760*(m:ℤ)^2 + 26370913953384*(m:ℤ) + 11581355195048), (1766086882560*(m:ℤ)^2 + 3102460465104*(m:ℤ) + 1362512375888), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
+
+/-- class n = 12252240k + 7105141, k = m + 0. Witnesses: ['60046954007040*k**2 + 69643158320736*k + 20193237030460', '3532173765120*k**2 + 4096656371808*k + 1187837472380', '2450448*k + 1421030'] -/
+theorem cls_12252240_7105141 (m : ℕ) : ∃ x y z : ℤ, 1 ≤ x ∧ 1 ≤ y ∧ 1 ≤ z ∧ -(12252240*(m:ℤ) + 7105141)*x*y - (12252240*(m:ℤ) + 7105141)*x*z - (12252240*(m:ℤ) + 7105141)*y*z + 5*x*y*z = 0 := by
+  have hm : (0:ℤ) ≤ (m:ℤ) := by positivity
+  refine ⟨(60046954007040*(m:ℤ)^2 + 69643158320736*(m:ℤ) + 20193237030460), (3532173765120*(m:ℤ)^2 + 4096656371808*(m:ℤ) + 1187837472380), (2450448*(m:ℤ) + 1421030), ?_, ?_, ?_, ?_⟩
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · nlinarith [hm, pow_nonneg hm 2, pow_nonneg hm 3, pow_nonneg hm 4, pow_nonneg hm 5, pow_nonneg hm 6, pow_nonneg hm 7, pow_nonneg hm 8]
+  · ring
