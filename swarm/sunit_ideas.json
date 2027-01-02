@@ -993,8 +993,59 @@
       "q": null,
       "rationale": "Divide the exponent search space into bands and run LLL on each to reduce the total number of vectors tested.",
       "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "p_adic_log",
+      "parameters": {
+        "max_iterations": 2000,
+        "precision": 40
+      },
+      "priority": 2,
+      "q": 7,
+      "rationale": "p-adic logarithm bounds can reduce exponent search space when a new prime 7 is added.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "sieving",
+      "parameters": {
+        "modulus": 210,
+        "window_size": 100000
+      },
+      "priority": 3,
+      "q": null,
+      "rationale": "A sieving step modulo the product of S quickly eliminates impossible residue classes before lattice reduction.",
+      "source": "llm:openai/gpt-oss-120b"
+    },
+    {
+      "S": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "method": "banding",
+      "parameters": {
+        "band_width": 5,
+        "max_height": 600
+      },
+      "priority": 4,
+      "q": null,
+      "rationale": "Banding the lattice by height can focus LLL on promising exponent vectors for the larger set S.",
+      "source": "llm:openai/gpt-oss-120b"
     }
   ],
   "kind": "sunit",
-  "updated_utc": "2027-01-01T07:18:39Z"
+  "updated_utc": "2027-01-02T06:50:09Z"
 }
